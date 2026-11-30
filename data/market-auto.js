@@ -6,7 +6,7 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-11-30T23:40:33.184Z",
+  "fetchedAt": "2026-11-30T23:41:14.055Z",
   "tradeDate": "20261130",
   "marketOpen": true,
   "okCount": 5,
