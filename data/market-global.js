@@ -6,7 +6,7 @@
  * ok:false 代表該標的當次抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_GLOBAL = {
-  "fetchedAt": "2026-11-30T23:41:15.684Z",
+  "fetchedAt": "2026-11-30T23:56:24.811Z",
   "okCount": 16,
   "totalCount": 16,
   "items": {
@@ -752,11 +752,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-11-30",
-          "close": 3655.1001,
+          "close": 3649.6001,
           "prevDate": "2026-11-27",
           "prevClose": 3639.6001,
-          "change": 15.5,
-          "changePct": 0.43,
+          "change": 10,
+          "changePct": 0.27,
           "gapDays": 3,
           "gapSuspect": false
         },
@@ -770,7 +770,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 2,
           "gapSuspect": false
         },
-        "quotePrice": 3655.1,
+        "quotePrice": 3649.6,
         "series": [
           {
             "date": "2026-11-20",
@@ -794,7 +794,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-11-30",
-            "close": 3655.1001
+            "close": 3649.6001
           }
         ],
         "currency": "USD",
@@ -818,11 +818,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-11-30",
-          "close": 159.605,
+          "close": 159.608,
           "prevDate": "2026-11-27",
           "prevClose": 159.281,
-          "change": 0.324,
-          "changePct": 0.2,
+          "change": 0.327,
+          "changePct": 0.21,
           "gapDays": 3,
           "gapSuspect": false
         },
@@ -836,7 +836,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 159.605,
+        "quotePrice": 159.608,
         "series": [
           {
             "date": "2026-11-23",
@@ -860,7 +860,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-11-30",
-            "close": 159.605
+            "close": 159.608
           }
         ],
         "currency": "JPY",
