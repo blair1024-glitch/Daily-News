@@ -80,6 +80,7 @@ window.RISK_HISTORY = {
     { date: "11/26", v: "v6.50", score: 2.12, signal: "r", taiex: 39151.81, chg: 956.38 },
     { date: "11/27", v: "v6.51", score: 2.20, signal: "r", taiex: 39308.08, chg: 156.27 },
     { date: "11/30", v: "v6.52", score: 2.38, signal: "r", taiex: 41119.55, chg: 1811.47 },
-    { date: "12/1", v: "v6.53", score: 2.38, signal: "r", taiex: 41540.04, chg: 420.49 }
+    { date: "12/1", v: "v6.53", score: 2.38, signal: "r", taiex: 41540.04, chg: 420.49 },
+    { date: "12/2", v: "v6.54", score: 2.34, signal: "r", taiex: 41252.01, chg: -288.03 }
   ]
 };
