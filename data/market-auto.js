@@ -6,16 +6,63 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-02T08:30:53.887Z",
+  "fetchedAt": "2026-12-02T18:00:23.986Z",
   "tradeDate": "20261202",
   "marketOpen": true,
-  "okCount": 4,
+  "okCount": 5,
   "totalCount": 5,
   "items": {
     "marginTwse": {
-      "ok": false,
+      "ok": true,
       "source": "TWSE MI_MARGN",
-      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
+      "value": {
+        "date": "20261202",
+        "financingAmountYi": {
+          "prevBalance": 4340.52,
+          "balance": 4341.8,
+          "change": 1.28,
+          "raw": [
+            "融資金額(仟元)",
+            "29,393,215",
+            "28,746,638",
+            "519,413",
+            "434,052,438",
+            "434,179,602"
+          ]
+        },
+        "shortSellingAmountYi": null,
+        "financingUnits": {
+          "prevBalance": 8706207,
+          "balance": 8626386,
+          "change": -79821,
+          "raw": [
+            "融資(交易單位)",
+            "454,722",
+            "529,349",
+            "5,194",
+            "8,706,207",
+            "8,626,386"
+          ]
+        },
+        "shortSellingUnits": {
+          "prevBalance": 190624,
+          "balance": 202320,
+          "change": 11696,
+          "raw": [
+            "融券(交易單位)",
+            "15,352",
+            "29,276",
+            "2,228",
+            "190,624",
+            "202,320"
+          ]
+        },
+        "summaryLabels": [
+          "融資(交易單位)",
+          "融券(交易單位)",
+          "融資金額(仟元)"
+        ]
+      }
     },
     "instTwse": {
       "ok": true,
@@ -24,12 +71,12 @@ window.MARKET_AUTO = {
         "date": "20261202",
         "unit": "億元",
         "foreign": -2.67,
-        "investmentTrust": 49.01,
+        "investmentTrust": 49.14,
         "dealer": -56.94,
         "dealerSelf": -32.13,
         "dealerHedge": -24.81,
-        "total": -10.61,
-        "checksum": -10.6,
+        "total": -10.48,
+        "checksum": -10.47,
         "checksumDelta": 0.01,
         "unitNames": [
           "自營商(自行買賣)",
@@ -49,7 +96,7 @@ window.MARKET_AUTO = {
         "requestedDate": "20261202",
         "matchedRequest": true,
         "rocDate": "115/12/02",
-        "turnoverYi": 10198.75,
+        "turnoverYi": 10224.53,
         "taiexClose": 41252.01,
         "taiexChange": -288.03
       }
@@ -75,7 +122,7 @@ window.MARKET_AUTO = {
           "field": "z",
           "misDate": "20261202"
         },
-        "turnoverYi": 2246.88,
+        "turnoverYi": 2278.25,
         "quoteCount": 13711
       }
     },
