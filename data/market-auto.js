@@ -6,16 +6,63 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-04T11:26:47.686Z",
+  "fetchedAt": "2026-12-04T19:36:55.636Z",
   "tradeDate": "20261204",
   "marketOpen": true,
-  "okCount": 4,
+  "okCount": 5,
   "totalCount": 5,
   "items": {
     "marginTwse": {
-      "ok": false,
+      "ok": true,
       "source": "TWSE MI_MARGN",
-      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
+      "value": {
+        "date": "20261204",
+        "financingAmountYi": {
+          "prevBalance": 4378.92,
+          "balance": 4369.81,
+          "change": -9.11,
+          "raw": [
+            "融資金額(仟元)",
+            "26,230,236",
+            "26,749,543",
+            "391,562",
+            "437,891,989",
+            "436,981,120"
+          ]
+        },
+        "shortSellingAmountYi": null,
+        "financingUnits": {
+          "prevBalance": 8595096,
+          "balance": 8479722,
+          "change": -115374,
+          "raw": [
+            "融資(交易單位)",
+            "384,184",
+            "493,367",
+            "6,191",
+            "8,595,096",
+            "8,479,722"
+          ]
+        },
+        "shortSellingUnits": {
+          "prevBalance": 206446,
+          "balance": 211508,
+          "change": 5062,
+          "raw": [
+            "融券(交易單位)",
+            "20,316",
+            "26,910",
+            "1,532",
+            "206,446",
+            "211,508"
+          ]
+        },
+        "summaryLabels": [
+          "融資(交易單位)",
+          "融券(交易單位)",
+          "融資金額(仟元)"
+        ]
+      }
     },
     "instTwse": {
       "ok": true,
@@ -24,13 +71,13 @@ window.MARKET_AUTO = {
         "date": "20261204",
         "unit": "億元",
         "foreign": -412.18,
-        "investmentTrust": 49.93,
+        "investmentTrust": 74.05,
         "dealer": -49.21,
         "dealerSelf": -27.46,
         "dealerHedge": -21.75,
-        "total": -411.47,
-        "checksum": -411.46,
-        "checksumDelta": 0.01,
+        "total": -387.34,
+        "checksum": -387.34,
+        "checksumDelta": 0,
         "unitNames": [
           "自營商(自行買賣)",
           "自營商(避險)",
