@@ -6,78 +6,31 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-03T21:59:24.021Z",
-  "tradeDate": "20261203",
+  "fetchedAt": "2026-12-04T11:26:47.686Z",
+  "tradeDate": "20261204",
   "marketOpen": true,
-  "okCount": 5,
+  "okCount": 4,
   "totalCount": 5,
   "items": {
     "marginTwse": {
-      "ok": true,
+      "ok": false,
       "source": "TWSE MI_MARGN",
-      "value": {
-        "date": "20261203",
-        "financingAmountYi": {
-          "prevBalance": 4341.8,
-          "balance": 4378.92,
-          "change": 37.12,
-          "raw": [
-            "融資金額(仟元)",
-            "24,722,344",
-            "20,214,941",
-            "795,065",
-            "434,179,578",
-            "437,891,916"
-          ]
-        },
-        "shortSellingAmountYi": null,
-        "financingUnits": {
-          "prevBalance": 8626384,
-          "balance": 8595094,
-          "change": -31290,
-          "raw": [
-            "融資(交易單位)",
-            "336,770",
-            "358,091",
-            "9,969",
-            "8,626,384",
-            "8,595,094"
-          ]
-        },
-        "shortSellingUnits": {
-          "prevBalance": 202320,
-          "balance": 206446,
-          "change": 4126,
-          "raw": [
-            "融券(交易單位)",
-            "19,332",
-            "25,756",
-            "2,298",
-            "202,320",
-            "206,446"
-          ]
-        },
-        "summaryLabels": [
-          "融資(交易單位)",
-          "融券(交易單位)",
-          "融資金額(仟元)"
-        ]
-      }
+      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
     },
     "instTwse": {
       "ok": true,
       "source": "TWSE BFI82U",
       "value": {
-        "date": "20261203",
+        "date": "20261204",
         "unit": "億元",
-        "foreign": 343.77,
-        "investmentTrust": 92.32,
-        "dealer": 72.3,
-        "dealerSelf": 42.22,
-        "dealerHedge": 30.08,
-        "total": 508.39,
-        "checksum": 508.39,
-        "checksumDelta": 0,
+        "foreign": -412.18,
+        "investmentTrust": 49.93,
+        "dealer": -49.21,
+        "dealerSelf": -27.46,
+        "dealerHedge": -21.75,
+        "total": -411.47,
+        "checksum": -411.46,
+        "checksumDelta": 0.01,
         "unitNames": [
           "自營商(自行買賣)",
           "自營商(避險)",
@@ -92,52 +45,52 @@ window.MARKET_AUTO = {
       "ok": true,
       "source": "TWSE FMTQIK",
       "value": {
-        "date": "20261203",
-        "requestedDate": "20261203",
+        "date": "20261204",
+        "requestedDate": "20261204",
         "matchedRequest": true,
-        "rocDate": "115/12/03",
-        "turnoverYi": 7834.12,
-        "taiexClose": 42043.09,
-        "taiexChange": 791.08
+        "rocDate": "115/12/04",
+        "turnoverYi": 8833.72,
+        "taiexClose": 40963.46,
+        "taiexChange": -1079.63
       }
     },
     "otcTpex": {
       "ok": true,
       "source": "TPEx OpenAPI",
       "value": {
-        "date": "20261203",
+        "date": "20261204",
         "index": {
-          "close": 324.92,
+          "close": 317.9,
           "source": "TWSE MIS getStockInfo（otc_o00.tw）",
           "field": "z",
-          "misDate": "20261203",
-          "open": 311.59,
-          "high": 324.94,
-          "low": 311.59,
-          "prevClose": 310.92,
+          "misDate": "20261204",
+          "open": 326.04,
+          "high": 330.44,
+          "low": 317.67,
+          "prevClose": 324.92,
           "name": "櫃買指數"
         },
         "indexCross": {
-          "taiexFromMis": 42043.09,
+          "taiexFromMis": 40963.46,
           "field": "z",
-          "misDate": "20261203"
+          "misDate": "20261204"
         },
-        "turnoverYi": 1893.63,
-        "quoteCount": 13766
+        "turnoverYi": 2012.13,
+        "quoteCount": 13719
       }
     },
     "txfTaifex": {
       "ok": true,
       "source": "TAIFEX futDataDown",
       "value": {
-        "date": "20261203",
+        "date": "20261204",
         "contractMonth": "202612",
-        "close": 41999,
-        "change": 882,
-        "volume": 58034,
-        "openInterest": 129699,
+        "close": 40690,
+        "change": -1332,
+        "volume": 75077,
+        "openInterest": 125602,
         "session": "一般",
-        "rowCount": 24,
+        "rowCount": 25,
         "header": [
           "交易日期",
           "契約",
