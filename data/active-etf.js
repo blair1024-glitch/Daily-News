@@ -7,7 +7,7 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2026-12-08T23:40:19.242Z",
+  "fetchedAt": "2026-12-09T07:49:46.901Z",
   "date": "20261209",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 16,
@@ -91,25 +91,7 @@ window.ACTIVE_ETF = {
           "shares": 8800000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "3017",
-            "name": "奇鋐",
-            "action": "增持",
-            "sharesChange": 70000,
-            "weightChange": 0.3
-          },
-          {
-            "code": "3443",
-            "name": "創意",
-            "action": "增持",
-            "sharesChange": 20000,
-            "weightChange": 0.09
-          }
-        ]
-      }
+      "diff": null
     },
     "00980A": {
       "ok": true,
@@ -189,10 +171,7 @@ window.ACTIVE_ETF = {
           "shares": 404000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": []
-      }
+      "diff": null
     },
     "00981A": {
       "ok": true,
@@ -272,10 +251,7 @@ window.ACTIVE_ETF = {
           "shares": 2813000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": []
-      }
+      "diff": null
     },
     "00982A": {
       "ok": true,
@@ -355,10 +331,7 @@ window.ACTIVE_ETF = {
           "shares": 270000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": []
-      }
+      "diff": null
     },
     "00984A": {
       "ok": true,
@@ -438,25 +411,7 @@ window.ACTIVE_ETF = {
           "shares": 3116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "1326",
-            "name": "台化",
-            "action": "新增",
-            "sharesChange": 3116000,
-            "weightChange": 2.18
-          },
-          {
-            "code": "1560",
-            "name": "中砂",
-            "action": "剔除",
-            "sharesChange": -272000,
-            "weightChange": -2.22
-          }
-        ]
-      }
+      "diff": null
     },
     "00985A": {
       "ok": true,
@@ -536,39 +491,7 @@ window.ACTIVE_ETF = {
           "shares": 417000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "6531",
-            "name": "愛普*",
-            "action": "新增",
-            "sharesChange": 1509000,
-            "weightChange": 3.02
-          },
-          {
-            "code": "3081",
-            "name": "聯亞",
-            "action": "新增",
-            "sharesChange": 417000,
-            "weightChange": 2.75
-          },
-          {
-            "code": "2059",
-            "name": "川湖",
-            "action": "剔除",
-            "sharesChange": -103000,
-            "weightChange": -2.71
-          },
-          {
-            "code": "2327",
-            "name": "國巨*",
-            "action": "剔除",
-            "sharesChange": -1834000,
-            "weightChange": -2.65
-          }
-        ]
-      }
+      "diff": null
     },
     "00987A": {
       "ok": true,
@@ -648,10 +571,7 @@ window.ACTIVE_ETF = {
           "shares": 116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": []
-      }
+      "diff": null
     },
     "00991A": {
       "ok": true,
@@ -731,18 +651,7 @@ window.ACTIVE_ETF = {
           "shares": 3600000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "減持",
-            "sharesChange": -100000,
-            "weightChange": -0.3
-          }
-        ]
-      }
+      "diff": null
     },
     "00992A": {
       "ok": true,
@@ -822,25 +731,7 @@ window.ACTIVE_ETF = {
           "shares": 242000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "2059",
-            "name": "川湖",
-            "action": "新增",
-            "sharesChange": 242000,
-            "weightChange": 3.98
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "剔除",
-            "sharesChange": -364000,
-            "weightChange": -4.06
-          }
-        ]
-      }
+      "diff": null
     },
     "00993A": {
       "ok": true,
@@ -920,25 +811,7 @@ window.ACTIVE_ETF = {
           "shares": 78000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "3017",
-            "name": "奇鋐",
-            "action": "新增",
-            "sharesChange": 78000,
-            "weightChange": 2.8
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "剔除",
-            "sharesChange": -47000,
-            "weightChange": -2.89
-          }
-        ]
-      }
+      "diff": null
     },
     "00994A": {
       "ok": true,
@@ -1018,32 +891,7 @@ window.ACTIVE_ETF = {
           "shares": 18000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "減持",
-            "sharesChange": -9000,
-            "weightChange": -0.74
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "新增",
-            "sharesChange": 18000,
-            "weightChange": 2.77
-          },
-          {
-            "code": "6805",
-            "name": "富世達",
-            "action": "剔除",
-            "sharesChange": -52000,
-            "weightChange": -3.23
-          }
-        ]
-      }
+      "diff": null
     },
     "00995A": {
       "ok": true,
@@ -1123,10 +971,7 @@ window.ACTIVE_ETF = {
           "shares": 442000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": []
-      }
+      "diff": null
     },
     "00983A": {
       "ok": true,
@@ -1206,10 +1051,7 @@ window.ACTIVE_ETF = {
           "shares": 3073
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": []
-      }
+      "diff": null
     },
     "00986A": {
       "ok": true,
@@ -1289,25 +1131,7 @@ window.ACTIVE_ETF = {
           "shares": 1250
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "AAPL",
-            "name": "Apple",
-            "action": "新增",
-            "sharesChange": 1250,
-            "weightChange": 3.21
-          },
-          {
-            "code": "NET",
-            "name": "Cloudflare",
-            "action": "剔除",
-            "sharesChange": -1200,
-            "weightChange": -3.3
-          }
-        ]
-      }
+      "diff": null
     },
     "00990A": {
       "ok": true,
@@ -1387,39 +1211,7 @@ window.ACTIVE_ETF = {
           "shares": 118980
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "ANT",
-            "name": "Anthropic",
-            "action": "新增",
-            "sharesChange": 311200,
-            "weightChange": 4.42
-          },
-          {
-            "code": "PLTR",
-            "name": "Palantir Technologies",
-            "action": "增持",
-            "sharesChange": 47300,
-            "weightChange": 1.14
-          },
-          {
-            "code": "NET",
-            "name": "Cloudflare",
-            "action": "增持",
-            "sharesChange": 10960,
-            "weightChange": 0.41
-          },
-          {
-            "code": "BE",
-            "name": "Bloom Energy",
-            "action": "剔除",
-            "sharesChange": -113887,
-            "weightChange": -2.91
-          }
-        ]
-      }
+      "diff": null
     },
     "00997A": {
       "ok": true,
@@ -1499,192 +1291,23 @@ window.ACTIVE_ETF = {
           "shares": 27170
         }
       ],
-      "diff": {
-        "prevAsOf": "20261208",
-        "changes": [
-          {
-            "code": "ABBV",
-            "name": "AbbVie",
-            "action": "新增",
-            "sharesChange": 27170,
-            "weightChange": 2.98
-          },
-          {
-            "code": "SNDK",
-            "name": "Sandisk",
-            "action": "剔除",
-            "sharesChange": -82576,
-            "weightChange": -3.08
-          }
-        ]
-      }
+      "diff": null
     }
   },
   "summaryTw": {
-    "fundsWithDiff": 12,
-    "totalActiveStocks": 11,
-    "topBought": [
-      {
-        "code": "3017",
-        "name": "奇鋐",
-        "fundsUp": 2,
-        "fundsDown": 0,
-        "totalSharesChange": 148000
-      },
-      {
-        "code": "1326",
-        "name": "台化",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 3116000
-      },
-      {
-        "code": "6531",
-        "name": "愛普*",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1509000
-      },
-      {
-        "code": "3081",
-        "name": "聯亞",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 417000
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": 139000
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 20000
-      },
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "fundsUp": 1,
-        "fundsDown": 2,
-        "totalSharesChange": -393000
-      }
-    ],
-    "topSold": [
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "fundsUp": 1,
-        "fundsDown": 2,
-        "totalSharesChange": -393000
-      },
-      {
-        "code": "2330",
-        "name": "台積電",
-        "fundsUp": 0,
-        "fundsDown": 2,
-        "totalSharesChange": -109000
-      },
-      {
-        "code": "2327",
-        "name": "國巨*",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -1834000
-      },
-      {
-        "code": "1560",
-        "name": "中砂",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -272000
-      },
-      {
-        "code": "6805",
-        "name": "富世達",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -52000
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": 139000
-      }
-    ],
-    "concentrationPct": 43.75,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   },
   "summaryOverseas": {
-    "fundsWithDiff": 4,
-    "totalActiveStocks": 7,
-    "topBought": [
-      {
-        "code": "ANT",
-        "name": "Anthropic",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 311200
-      },
-      {
-        "code": "PLTR",
-        "name": "Palantir Technologies",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 47300
-      },
-      {
-        "code": "ABBV",
-        "name": "AbbVie",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 27170
-      },
-      {
-        "code": "NET",
-        "name": "Cloudflare",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": 9760
-      },
-      {
-        "code": "AAPL",
-        "name": "Apple",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1250
-      }
-    ],
-    "topSold": [
-      {
-        "code": "BE",
-        "name": "Bloom Energy",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -113887
-      },
-      {
-        "code": "SNDK",
-        "name": "Sandisk",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -82576
-      },
-      {
-        "code": "NET",
-        "name": "Cloudflare",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": 9760
-      }
-    ],
-    "concentrationPct": 62.5,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   }
 };
