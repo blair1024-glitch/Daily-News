@@ -6,7 +6,7 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-09T23:40:01.829Z",
+  "fetchedAt": "2026-12-10T01:18:29.519Z",
   "tradeDate": "20261209",
   "marketOpen": true,
   "okCount": 5,
@@ -111,9 +111,9 @@ window.MARKET_AUTO = {
           "source": "TWSE MIS getStockInfo（otc_o00.tw）",
           "field": "y",
           "misDate": "20261210",
-          "open": null,
-          "high": null,
-          "low": null,
+          "open": 305.22,
+          "high": 313.81,
+          "low": 305.22,
           "prevClose": 302.13,
           "name": "櫃買指數"
         },
