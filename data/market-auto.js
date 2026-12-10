@@ -6,16 +6,63 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-10T11:08:05.217Z",
+  "fetchedAt": "2026-12-10T23:39:49.882Z",
   "tradeDate": "20261210",
   "marketOpen": true,
-  "okCount": 4,
+  "okCount": 5,
   "totalCount": 5,
   "items": {
     "marginTwse": {
-      "ok": false,
+      "ok": true,
       "source": "TWSE MI_MARGN",
-      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
+      "value": {
+        "date": "20261210",
+        "financingAmountYi": {
+          "prevBalance": 4292,
+          "balance": 4334.03,
+          "change": 42.03,
+          "raw": [
+            "融資金額(仟元)",
+            "15,552,650",
+            "10,914,249",
+            "435,277",
+            "429,200,307",
+            "433,403,430"
+          ]
+        },
+        "shortSellingAmountYi": null,
+        "financingUnits": {
+          "prevBalance": 8506407,
+          "balance": 8530749,
+          "change": 24342,
+          "raw": [
+            "融資(交易單位)",
+            "236,325",
+            "202,815",
+            "9,168",
+            "8,506,407",
+            "8,530,749"
+          ]
+        },
+        "shortSellingUnits": {
+          "prevBalance": 187298,
+          "balance": 198538,
+          "change": 11240,
+          "raw": [
+            "融券(交易單位)",
+            "11,360",
+            "25,793",
+            "3,193",
+            "187,298",
+            "198,538"
+          ]
+        },
+        "summaryLabels": [
+          "融資(交易單位)",
+          "融券(交易單位)",
+          "融資金額(仟元)"
+        ]
+      }
     },
     "instTwse": {
       "ok": true,
@@ -24,13 +71,13 @@ window.MARKET_AUTO = {
         "date": "20261210",
         "unit": "億元",
         "foreign": -82.98,
-        "investmentTrust": 12.64,
+        "investmentTrust": 18.43,
         "dealer": -4.58,
         "dealerSelf": -8.79,
         "dealerHedge": 4.21,
-        "total": -74.92,
-        "checksum": -74.92,
-        "checksumDelta": 0,
+        "total": -69.14,
+        "checksum": -69.13,
+        "checksumDelta": 0.01,
         "unitNames": [
           "自營商(自行買賣)",
           "自營商(避險)",
@@ -62,18 +109,18 @@ window.MARKET_AUTO = {
         "index": {
           "close": 310.27,
           "source": "TWSE MIS getStockInfo（otc_o00.tw）",
-          "field": "z",
-          "misDate": "20261210",
-          "open": 305.22,
-          "high": 313.83,
-          "low": 305.22,
-          "prevClose": 302.13,
+          "field": "y",
+          "misDate": "20261211",
+          "open": null,
+          "high": null,
+          "low": null,
+          "prevClose": 310.27,
           "name": "櫃買指數"
         },
         "indexCross": {
           "taiexFromMis": 38880.12,
-          "field": "z",
-          "misDate": "20261210"
+          "field": "y",
+          "misDate": "20261211"
         },
         "turnoverYi": 1505.41,
         "quoteCount": 13805
