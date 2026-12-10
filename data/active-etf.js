@@ -7,7 +7,7 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2026-12-09T23:41:13.602Z",
+  "fetchedAt": "2026-12-10T11:27:06.507Z",
   "date": "20261210",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 16,
@@ -91,25 +91,7 @@ window.ACTIVE_ETF = {
           "shares": 8800000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": [
-          {
-            "code": "2383",
-            "name": "台光電",
-            "action": "增持",
-            "sharesChange": 50000,
-            "weightChange": 0.14
-          },
-          {
-            "code": "3443",
-            "name": "創意",
-            "action": "增持",
-            "sharesChange": 25000,
-            "weightChange": 0.41
-          }
-        ]
-      }
+      "diff": null
     },
     "00980A": {
       "ok": true,
@@ -189,10 +171,7 @@ window.ACTIVE_ETF = {
           "shares": 404000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00981A": {
       "ok": true,
@@ -272,25 +251,7 @@ window.ACTIVE_ETF = {
           "shares": 2813000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": [
-          {
-            "code": "2454",
-            "name": "聯發科",
-            "action": "減持",
-            "sharesChange": -564000,
-            "weightChange": -1.08
-          },
-          {
-            "code": "2345",
-            "name": "智邦",
-            "action": "增持",
-            "sharesChange": 307000,
-            "weightChange": 0.73
-          }
-        ]
-      }
+      "diff": null
     },
     "00982A": {
       "ok": true,
@@ -370,18 +331,7 @@ window.ACTIVE_ETF = {
           "shares": 270000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": [
-          {
-            "code": "6531",
-            "name": "愛普*",
-            "action": "減持",
-            "sharesChange": -493000,
-            "weightChange": -0.7
-          }
-        ]
-      }
+      "diff": null
     },
     "00984A": {
       "ok": true,
@@ -461,10 +411,7 @@ window.ACTIVE_ETF = {
           "shares": 3116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00985A": {
       "ok": true,
@@ -544,25 +491,7 @@ window.ACTIVE_ETF = {
           "shares": 417000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": [
-          {
-            "code": "2345",
-            "name": "智邦",
-            "action": "新增",
-            "sharesChange": 441000,
-            "weightChange": 2.95
-          },
-          {
-            "code": "6669",
-            "name": "緯穎",
-            "action": "剔除",
-            "sharesChange": -474036,
-            "weightChange": -2.84
-          }
-        ]
-      }
+      "diff": null
     },
     "00987A": {
       "ok": true,
@@ -642,10 +571,7 @@ window.ACTIVE_ETF = {
           "shares": 116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00991A": {
       "ok": true,
@@ -725,10 +651,7 @@ window.ACTIVE_ETF = {
           "shares": 3600000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00992A": {
       "ok": true,
@@ -808,10 +731,7 @@ window.ACTIVE_ETF = {
           "shares": 242000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00993A": {
       "ok": true,
@@ -891,10 +811,7 @@ window.ACTIVE_ETF = {
           "shares": 78000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00994A": {
       "ok": true,
@@ -974,10 +891,7 @@ window.ACTIVE_ETF = {
           "shares": 18000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00995A": {
       "ok": true,
@@ -1057,10 +971,7 @@ window.ACTIVE_ETF = {
           "shares": 442000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00983A": {
       "ok": true,
@@ -1140,18 +1051,7 @@ window.ACTIVE_ETF = {
           "shares": 3073
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": [
-          {
-            "code": "SPCX",
-            "name": "SpaceX",
-            "action": "增持",
-            "sharesChange": 206,
-            "weightChange": 0.42
-          }
-        ]
-      }
+      "diff": null
     },
     "00986A": {
       "ok": true,
@@ -1231,25 +1131,7 @@ window.ACTIVE_ETF = {
           "shares": 1200
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": [
-          {
-            "code": "NET",
-            "name": "Cloudflare",
-            "action": "新增",
-            "sharesChange": 1200,
-            "weightChange": 3.29
-          },
-          {
-            "code": "AAPL",
-            "name": "Apple",
-            "action": "剔除",
-            "sharesChange": -1250,
-            "weightChange": -3.21
-          }
-        ]
-      }
+      "diff": null
     },
     "00990A": {
       "ok": true,
@@ -1329,10 +1211,7 @@ window.ACTIVE_ETF = {
           "shares": 118980
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     },
     "00997A": {
       "ok": true,
@@ -1412,93 +1291,23 @@ window.ACTIVE_ETF = {
           "shares": 27170
         }
       ],
-      "diff": {
-        "prevAsOf": "20261209",
-        "changes": []
-      }
+      "diff": null
     }
   },
   "summaryTw": {
-    "fundsWithDiff": 12,
-    "totalActiveStocks": 6,
-    "topBought": [
-      {
-        "code": "2345",
-        "name": "智邦",
-        "fundsUp": 2,
-        "fundsDown": 0,
-        "totalSharesChange": 748000
-      },
-      {
-        "code": "2383",
-        "name": "台光電",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 50000
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 25000
-      }
-    ],
-    "topSold": [
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -564000
-      },
-      {
-        "code": "6531",
-        "name": "愛普*",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -493000
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -474036
-      }
-    ],
-    "concentrationPct": 85.71,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   },
   "summaryOverseas": {
-    "fundsWithDiff": 4,
-    "totalActiveStocks": 3,
-    "topBought": [
-      {
-        "code": "NET",
-        "name": "Cloudflare",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1200
-      },
-      {
-        "code": "SPCX",
-        "name": "SpaceX",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 206
-      }
-    ],
-    "topSold": [
-      {
-        "code": "AAPL",
-        "name": "Apple",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -1250
-      }
-    ],
-    "concentrationPct": 100,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   }
 };
