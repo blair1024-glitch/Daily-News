@@ -6,16 +6,63 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-11T11:55:25.186Z",
+  "fetchedAt": "2026-12-12T03:58:11.297Z",
   "tradeDate": "20261211",
   "marketOpen": true,
-  "okCount": 4,
+  "okCount": 5,
   "totalCount": 5,
   "items": {
     "marginTwse": {
-      "ok": false,
+      "ok": true,
       "source": "TWSE MI_MARGN",
-      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
+      "value": {
+        "date": "20261211",
+        "financingAmountYi": {
+          "prevBalance": 4334.03,
+          "balance": 4238.24,
+          "change": -95.79,
+          "raw": [
+            "融資金額(仟元)",
+            "13,158,717",
+            "21,376,485",
+            "1,361,565",
+            "433,403,430",
+            "423,824,097"
+          ]
+        },
+        "shortSellingAmountYi": null,
+        "financingUnits": {
+          "prevBalance": 8530747,
+          "balance": 8497390,
+          "change": -33357,
+          "raw": [
+            "融資(交易單位)",
+            "334,746",
+            "357,719",
+            "10,384",
+            "8,530,747",
+            "8,497,390"
+          ]
+        },
+        "shortSellingUnits": {
+          "prevBalance": 198538,
+          "balance": 203135,
+          "change": 4597,
+          "raw": [
+            "融券(交易單位)",
+            "20,386",
+            "26,027",
+            "1,044",
+            "198,538",
+            "203,135"
+          ]
+        },
+        "summaryLabels": [
+          "融資(交易單位)",
+          "融券(交易單位)",
+          "融資金額(仟元)"
+        ]
+      }
     },
     "instTwse": {
       "ok": true,
