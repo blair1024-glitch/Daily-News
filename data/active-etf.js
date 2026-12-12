@@ -7,8 +7,8 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2026-12-11T12:13:17.402Z",
-  "date": "20261211",
+  "fetchedAt": "2026-12-12T12:25:14.156Z",
+  "date": "20261212",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 16,
   "totalCount": 16,
@@ -18,7 +18,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動統一升級50",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00403a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -92,23 +92,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "2383",
-            "name": "台光電",
-            "action": "增持",
-            "sharesChange": 75000,
-            "weightChange": 0.14
-          },
-          {
-            "code": "3653",
-            "name": "健策",
-            "action": "增持",
-            "sharesChange": 30000,
-            "weightChange": 0.52
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00980A": {
@@ -116,7 +101,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動野村臺灣優選",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00980a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -190,7 +175,7 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
+        "prevAsOf": "20261211",
         "changes": []
       }
     },
@@ -199,7 +184,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動統一台股增長",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00981a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -273,16 +258,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "2454",
-            "name": "聯發科",
-            "action": "減持",
-            "sharesChange": -339000,
-            "weightChange": -0.18
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00982A": {
@@ -290,7 +267,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動群益台灣強棒",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00982a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "3105",
@@ -364,16 +341,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "6531",
-            "name": "愛普*",
-            "action": "減持",
-            "sharesChange": -1202000,
-            "weightChange": -1.58
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00984A": {
@@ -381,7 +350,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動安聯台灣高息",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00984a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "3443",
@@ -455,7 +424,7 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
+        "prevAsOf": "20261211",
         "changes": []
       }
     },
@@ -464,7 +433,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動野村台灣50",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00985a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -538,65 +507,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "3036",
-            "name": "文曄",
-            "action": "增持",
-            "sharesChange": 1115000,
-            "weightChange": 1.07
-          },
-          {
-            "code": "2303",
-            "name": "聯電",
-            "action": "減持",
-            "sharesChange": -1735000,
-            "weightChange": -0.52
-          },
-          {
-            "code": "2059",
-            "name": "川湖",
-            "action": "新增",
-            "sharesChange": 121000,
-            "weightChange": 3.05
-          },
-          {
-            "code": "6531",
-            "name": "愛普*",
-            "action": "增持",
-            "sharesChange": 70000,
-            "weightChange": 0.01
-          },
-          {
-            "code": "6669",
-            "name": "緯穎",
-            "action": "新增",
-            "sharesChange": 490036,
-            "weightChange": 2.94
-          },
-          {
-            "code": "6442",
-            "name": "光聖",
-            "action": "減持",
-            "sharesChange": -57000,
-            "weightChange": -0.35
-          },
-          {
-            "code": "2345",
-            "name": "智邦",
-            "action": "剔除",
-            "sharesChange": -441000,
-            "weightChange": -2.95
-          },
-          {
-            "code": "3081",
-            "name": "聯亞",
-            "action": "剔除",
-            "sharesChange": -417000,
-            "weightChange": -2.84
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00987A": {
@@ -604,7 +516,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動台新優勢成長",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00987a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2383",
@@ -678,23 +590,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "1303",
-            "name": "南亞",
-            "action": "新增",
-            "sharesChange": 317000,
-            "weightChange": 4.29
-          },
-          {
-            "code": "3037",
-            "name": "欣興",
-            "action": "剔除",
-            "sharesChange": -116000,
-            "weightChange": -4.38
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00991A": {
@@ -702,7 +599,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動復華未來50",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00991a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -776,23 +673,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "3653",
-            "name": "健策",
-            "action": "新增",
-            "sharesChange": 457000,
-            "weightChange": 4.22
-          },
-          {
-            "code": "8046",
-            "name": "南電",
-            "action": "剔除",
-            "sharesChange": -3600000,
-            "weightChange": -4.17
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00992A": {
@@ -800,7 +682,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動群益科技創新",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00992a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -874,23 +756,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "新增",
-            "sharesChange": 364000,
-            "weightChange": 3.99
-          },
-          {
-            "code": "2059",
-            "name": "川湖",
-            "action": "剔除",
-            "sharesChange": -242000,
-            "weightChange": -3.91
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00993A": {
@@ -898,7 +765,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動安聯台灣",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00993a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -972,23 +839,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "新增",
-            "sharesChange": 47000,
-            "weightChange": 2.81
-          },
-          {
-            "code": "3017",
-            "name": "奇鋐",
-            "action": "剔除",
-            "sharesChange": -78000,
-            "weightChange": -2.76
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00994A": {
@@ -996,7 +848,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動第一金台股優",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00994a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -1070,30 +922,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "減持",
-            "sharesChange": -21000,
-            "weightChange": -0.95
-          },
-          {
-            "code": "2345",
-            "name": "智邦",
-            "action": "新增",
-            "sharesChange": 42000,
-            "weightChange": 2.63
-          },
-          {
-            "code": "1303",
-            "name": "南亞",
-            "action": "剔除",
-            "sharesChange": -417000,
-            "weightChange": -3.68
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00995A": {
@@ -1101,7 +931,7 @@ window.ACTIVE_ETF = {
       "category": "tw",
       "fundName": "主動中信台灣卓越",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00995a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -1175,7 +1005,7 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
+        "prevAsOf": "20261211",
         "changes": []
       }
     },
@@ -1184,7 +1014,7 @@ window.ACTIVE_ETF = {
       "category": "overseas",
       "fundName": "主動中信ARK創新",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00983a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "SPCX",
@@ -1258,16 +1088,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "TSLA",
-            "name": "Tesla",
-            "action": "增持",
-            "sharesChange": 287,
-            "weightChange": 0.48
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00986A": {
@@ -1275,7 +1097,7 @@ window.ACTIVE_ETF = {
       "category": "overseas",
       "fundName": "主動台新龍頭成長",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00986a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "2330",
@@ -1349,23 +1171,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "LITE",
-            "name": "Lumentum",
-            "action": "新增",
-            "sharesChange": 780,
-            "weightChange": 3.24
-          },
-          {
-            "code": "NET",
-            "name": "Cloudflare",
-            "action": "剔除",
-            "sharesChange": -1200,
-            "weightChange": -3.29
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00990A": {
@@ -1373,7 +1180,7 @@ window.ACTIVE_ETF = {
       "category": "overseas",
       "fundName": "主動元大AI新經濟",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00990a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "GOOGL",
@@ -1447,30 +1254,8 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "META",
-            "name": "Meta",
-            "action": "增持",
-            "sharesChange": 12680,
-            "weightChange": 1.2
-          },
-          {
-            "code": "MSFT",
-            "name": "Microsoft",
-            "action": "新增",
-            "sharesChange": 72160,
-            "weightChange": 4.07
-          },
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "剔除",
-            "sharesChange": -518000,
-            "weightChange": -4.05
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     },
     "00997A": {
@@ -1478,7 +1263,7 @@ window.ACTIVE_ETF = {
       "category": "overseas",
       "fundName": "主動群益美國增長",
       "source": "https://www.moneydj.com/etf/x/basic/basic0007.xdjhtm?etfid=00997a.tw",
-      "fetchedDate": "20261211",
+      "fetchedDate": "20261212",
       "holdings": [
         {
           "code": "AAPL",
@@ -1552,247 +1337,25 @@ window.ACTIVE_ETF = {
         }
       ],
       "diff": {
-        "prevAsOf": "20261210",
-        "changes": [
-          {
-            "code": "AMD",
-            "name": "AMD",
-            "action": "減持",
-            "sharesChange": -2853,
-            "weightChange": -0.45
-          },
-          {
-            "code": "STX",
-            "name": "Seagate",
-            "action": "減持",
-            "sharesChange": -2908,
-            "weightChange": -0.53
-          },
-          {
-            "code": "WDC",
-            "name": "Western Digital",
-            "action": "減持",
-            "sharesChange": -868,
-            "weightChange": -0.03
-          }
-        ]
+        "prevAsOf": "20261211",
+        "changes": []
       }
     }
   },
   "summaryTw": {
     "fundsWithDiff": 12,
-    "totalActiveStocks": 17,
-    "topBought": [
-      {
-        "code": "3653",
-        "name": "健策",
-        "fundsUp": 2,
-        "fundsDown": 0,
-        "totalSharesChange": 487000
-      },
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "fundsUp": 2,
-        "fundsDown": 0,
-        "totalSharesChange": 411000
-      },
-      {
-        "code": "3036",
-        "name": "文曄",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1115000
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 490036
-      },
-      {
-        "code": "2383",
-        "name": "台光電",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 75000
-      },
-      {
-        "code": "1303",
-        "name": "南亞",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -100000
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -121000
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -399000
-      },
-      {
-        "code": "6531",
-        "name": "愛普*",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -1132000
-      }
-    ],
-    "topSold": [
-      {
-        "code": "8046",
-        "name": "南電",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -3600000
-      },
-      {
-        "code": "2303",
-        "name": "聯電",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -1735000
-      },
-      {
-        "code": "6531",
-        "name": "愛普*",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -1132000
-      },
-      {
-        "code": "3081",
-        "name": "聯亞",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -417000
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -399000
-      },
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -339000
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -121000
-      },
-      {
-        "code": "3037",
-        "name": "欣興",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -116000
-      },
-      {
-        "code": "1303",
-        "name": "南亞",
-        "fundsUp": 1,
-        "fundsDown": 1,
-        "totalSharesChange": -100000
-      },
-      {
-        "code": "3017",
-        "name": "奇鋐",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -78000
-      }
-    ],
-    "concentrationPct": 30.43,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   },
   "summaryOverseas": {
     "fundsWithDiff": 4,
-    "totalActiveStocks": 9,
-    "topBought": [
-      {
-        "code": "MSFT",
-        "name": "Microsoft",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 72160
-      },
-      {
-        "code": "META",
-        "name": "Meta",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 12680
-      },
-      {
-        "code": "LITE",
-        "name": "Lumentum",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 780
-      },
-      {
-        "code": "TSLA",
-        "name": "Tesla",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 287
-      }
-    ],
-    "topSold": [
-      {
-        "code": "2330",
-        "name": "台積電",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -518000
-      },
-      {
-        "code": "STX",
-        "name": "Seagate",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -2908
-      },
-      {
-        "code": "AMD",
-        "name": "AMD",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -2853
-      },
-      {
-        "code": "NET",
-        "name": "Cloudflare",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -1200
-      },
-      {
-        "code": "WDC",
-        "name": "Western Digital",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -868
-      }
-    ],
-    "concentrationPct": 55.56,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   }
 };
