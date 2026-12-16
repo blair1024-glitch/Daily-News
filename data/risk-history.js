@@ -90,6 +90,7 @@ window.RISK_HISTORY = {
     { date: "12/10", v: "v6.60", score: 1.90, signal: "r", taiex: 38880.12, chg: 246.83, note: "v6.60補發：session中斷，12/14才回溯補上" },
     { date: "12/11", v: "v6.60", score: 1.40, signal: "r", taiex: 36814.39, chg: -2065.73, note: "v6.60補發：session中斷，12/14才回溯補上" },
     { date: "12/14", v: "v6.61", score: 1.52, signal: "r", taiex: 37028.17, chg: 213.78 },
-    { date: "12/15", v: "v6.62", score: 1.46, signal: "r", taiex: 36102.06, chg: -926.11 }
+    { date: "12/15", v: "v6.62", score: 1.46, signal: "r", taiex: 36102.06, chg: -926.11 },
+    { date: "12/16", v: "v6.63", score: 1.52, signal: "r", taiex: 36866.52, chg: 764.46 }
   ]
 };
