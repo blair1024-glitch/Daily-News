@@ -57,6 +57,24 @@ function addDays(date8, n) {
   d.setDate(d.getDate() + n);
   return ymd(d);
 }
+function weekday(date8) {
+  const d = new Date(Number(date8.slice(0, 4)), Number(date8.slice(4, 6)) - 1, Number(date8.slice(6, 8)));
+  return d.getDay(); // 0=Sun ... 6=Sat
+}
+/**
+ * 查詢區間的終點不可以是「今天」——台股 13:30 收盤，若現在還在收盤前，
+ * 今天這個商業日根本還沒有資料，期交所對這種查詢整段回傳錯誤頁（HTML），
+ * 而不是「今天那列缺資料」，導致整個區間查詢失敗。因此比照
+ * fetch-tw-market.yml「決定抓取日期」同樣的規則：未過台北 15:00 就退回
+ * 前一天，再往回跳過週六日，確保終點必然是一個已經收盤的交易日。
+ */
+function safeEndDate() {
+  const now = taipeiNow();
+  let d8 = ymd(now);
+  if (now.getUTCHours() < 15) d8 = addDays(d8, -1);
+  while (weekday(d8) === 0 || weekday(d8) === 6) d8 = addDays(d8, -1);
+  return d8;
+}
 
 /** 期交所下載頁回傳 cp950（Big5 超集），用位元組解碼，否則中文表頭全亂碼。 */
 async function requestBig5(label, url, init = {}) {
@@ -207,7 +225,7 @@ function monthlyChunks(startDate, endDate) {
 
 async function main() {
   const existing = loadExisting();
-  const todayStr = ymd(taipeiNow());
+  const todayStr = safeEndDate();
 
   let startDate = EARLIEST_DATE;
   if (existing.points.length) {
