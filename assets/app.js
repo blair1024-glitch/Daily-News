@@ -455,6 +455,141 @@
     });
   })();
 
+  // ---- 📐 futures-position（外資臺股期貨多空未平倉歷史）-------------------
+  (function renderFuturesPosition() {
+    var FH = window.FUTURES_POSITION_HISTORY;
+    var pts = FH && FH.points ? FH.points : [];
+    var section = el("futures-position");
+    if (!pts.length) { if (section) section.hidden = true; return; }
+
+    var last = pts[pts.length - 1];
+    var netSign = last.foreign.netOi >= 0 ? "+" : "";
+    el("futpos-hint").textContent =
+      "今日淨" + (last.foreign.netOi >= 0 ? "多" : "空") + " " + netSign + last.foreign.netOi.toLocaleString("en-US") + " 口　·　" + pts.length + " 個交易日";
+    el("futpos-note").textContent = FH.note || "";
+
+    html(el("futpos-table-body"), pts.map(function (p) {
+      var f = p.foreign;
+      var netSign2 = f.netOi >= 0 ? "+" : "";
+      return "<tr>" +
+        "<td>" + esc(p.date) + "</td>" +
+        '<td class="num">' + f.longOi.toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + f.shortOi.toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + netSign2 + f.netOi.toLocaleString("en-US") + "</td>" +
+      "</tr>";
+    }).join(""));
+
+    var PAD_L = 52, PAD_R = 12, PAD_T = 14, PAD_B = 22;
+    function xScale(i, W) { return PAD_L + (i / (pts.length - 1)) * (W - PAD_L - PAD_R); }
+
+    var svg = el("futpos-svg");
+    var vb = svg.getAttribute("viewBox").split(" ");
+    var W = Number(vb[2]), H = Number(vb[3]);
+
+    var longs = pts.map(function (p) { return p.foreign.longOi; });
+    var shorts = pts.map(function (p) { return p.foreign.shortOi; });
+    var min = Math.min.apply(null, longs.concat(shorts));
+    var max = Math.max.apply(null, longs.concat(shorts));
+    var pad = (max - min) * 0.12 || max * 0.05;
+    var lo = Math.max(0, min - pad), hi = max + pad;
+    function y(v) { return PAD_T + (1 - (v - lo) / (hi - lo)) * (H - PAD_T - PAD_B); }
+
+    function niceTicks(a, b, count) {
+      var span = b - a, rawStep = span / count;
+      var mag = Math.pow(10, Math.floor(Math.log(rawStep) / Math.LN10));
+      var norm = rawStep / mag, step;
+      if (norm < 1.5) step = 1 * mag;
+      else if (norm < 3) step = 2 * mag;
+      else if (norm < 7) step = 5 * mag;
+      else step = 10 * mag;
+      var ticks = [], t = Math.ceil(a / step) * step;
+      for (; t <= b + 1e-9; t += step) ticks.push(Math.round(t));
+      return ticks;
+    }
+
+    var out = "";
+    niceTicks(lo, hi, 4).forEach(function (t) {
+      var yy = y(t);
+      out += '<line class="trend-grid" x1="' + PAD_L + '" y1="' + yy + '" x2="' + (W - PAD_R) + '" y2="' + yy + '"></line>';
+      out += '<text class="trend-axis-label" x="' + (PAD_L - 6) + '" y="' + (yy + 3) + '" text-anchor="end">' + t.toLocaleString("en-US") + "</text>";
+    });
+    out += '<line class="trend-baseline" x1="' + PAD_L + '" y1="' + (H - PAD_B) + '" x2="' + (W - PAD_R) + '" y2="' + (H - PAD_B) + '"></line>';
+
+    var lastShown = -Infinity;
+    pts.forEach(function (p, i) {
+      var isLast = i === pts.length - 1;
+      if ((i % 4 === 0 && i - lastShown >= 3) || (isLast && i - lastShown >= 4)) {
+        out += '<text class="trend-axis-label" x="' + xScale(i, W) + '" y="' + (H - 6) + '" text-anchor="middle">' + esc(p.date) + "</text>";
+        lastShown = i;
+      }
+    });
+
+    function seriesPath(key, areaClass, lineClass, dotClass) {
+      var linePts = pts.map(function (p, i) { return xScale(i, W) + "," + y(p.foreign[key]); }).join(" L ");
+      var path = '<path class="' + areaClass + '" d="M ' + xScale(0, W) + "," + (H - PAD_B) +
+             " L " + linePts + " L " + xScale(pts.length - 1, W) + "," + (H - PAD_B) + ' Z"></path>';
+      path += '<path class="' + lineClass + '" d="M ' + linePts + '"></path>';
+      pts.forEach(function (p, i) {
+        path += '<circle class="trend-dot-ring" cx="' + xScale(i, W) + '" cy="' + y(p.foreign[key]) + '" r="5"></circle>';
+        path += '<circle class="' + dotClass + '" cx="' + xScale(i, W) + '" cy="' + y(p.foreign[key]) + '" r="3.4"></circle>';
+      });
+      var lastI = pts.length - 1;
+      path += '<text class="trend-end-label" x="' + xScale(lastI, W) + '" y="' + (y(pts[lastI].foreign[key]) - 10) + '" text-anchor="end">' +
+        pts[lastI].foreign[key].toLocaleString("en-US") + "</text>";
+      return path;
+    }
+    out += seriesPath("shortOi", "trend-area-short", "trend-line-short", "trend-dot-short");
+    out += seriesPath("longOi", "trend-area-long", "trend-line-long", "trend-dot-long");
+
+    out += '<line class="trend-crosshair" id="futpos-ch" x1="0" y1="' + PAD_T + '" x2="0" y2="' + (H - PAD_B) + '"></line>';
+    out += '<rect class="trend-hit" id="futpos-hit" x="' + PAD_L + '" y="0" width="' + (W - PAD_L - PAD_R) + '" height="' + H + '"></rect>';
+    svg.innerHTML = out;
+
+    var tooltip = el("futpos-tooltip");
+    var wrap = el("futpos-wrap");
+    var ch = el("futpos-ch");
+    var hit = el("futpos-hit");
+
+    function nearestIndex(clientX) {
+      var rect = hit.getBoundingClientRect();
+      var plotW = W - PAD_L - PAD_R;
+      var scale = plotW / rect.width;
+      var localX = PAD_L + (clientX - rect.left) * scale;
+      var best = 0, bestDist = Infinity;
+      pts.forEach(function (_, i) {
+        var dist = Math.abs(xScale(i, W) - localX);
+        if (dist < bestDist) { bestDist = dist; best = i; }
+      });
+      return best;
+    }
+    function showAt(i) {
+      var xx = xScale(i, W);
+      ch.setAttribute("x1", xx); ch.setAttribute("x2", xx); ch.style.opacity = 1;
+      var f = pts[i].foreign;
+      var netSign3 = f.netOi >= 0 ? "+" : "";
+      html(tooltip,
+        '<div class="tt-date">' + esc(pts[i].date) + "</div>" +
+        '<div class="tt-row"><span class="tt-key" style="background:var(--green)"></span>多方未平倉' +
+          '<span class="tt-val">' + f.longOi.toLocaleString("en-US") + " 口</span></div>" +
+        '<div class="tt-row"><span class="tt-key" style="background:var(--red)"></span>空方未平倉' +
+          '<span class="tt-val">' + f.shortOi.toLocaleString("en-US") + " 口</span></div>" +
+        '<div class="tt-row"><span class="tt-key" style="background:var(--text-faint)"></span>淨部位' +
+          '<span class="tt-val">' + netSign3 + f.netOi.toLocaleString("en-US") + " 口</span></div>"
+      );
+      tooltip.style.opacity = 1;
+      var svgRect = svg.getBoundingClientRect();
+      var wrapRect = wrap.getBoundingClientRect();
+      var ratio = svgRect.width / W;
+      var left = xx * ratio + 12;
+      if (left + 190 > wrapRect.width) left = xx * ratio - 190 - 12;
+      tooltip.style.left = left + "px";
+      tooltip.style.top = "0px";
+    }
+    function hideAll() { ch.style.opacity = 0; tooltip.style.opacity = 0; }
+    hit.addEventListener("pointermove", function (e) { showAt(nearestIndex(e.clientX)); });
+    hit.addEventListener("pointerleave", hideAll);
+  })();
+
   // ---- 🔬 active-etf（主動式ETF動向：台股型／海外型分開統計）--------------
   (function activeEtf() {
     var ae = D.activeEtf;

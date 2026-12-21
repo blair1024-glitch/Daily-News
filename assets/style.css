@@ -593,3 +593,10 @@ td.bar-cell .score-fill { border-radius: 4px; transition: width .6s cubic-bezier
 details.trend-table { margin-top: 6px; }
 details.trend-table summary { cursor: pointer; font-size: .84rem; color: var(--text-muted); padding: 6px 0; }
 details.trend-table table { margin-top: 6px; }
+
+.trend-line-long  { fill: none; stroke: var(--green); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.trend-line-short { fill: none; stroke: var(--red);   stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.trend-area-long  { fill: var(--green); opacity: .08; }
+.trend-area-short { fill: var(--red);   opacity: .08; }
+.trend-dot-long  { fill: var(--green); }
+.trend-dot-short { fill: var(--red); }

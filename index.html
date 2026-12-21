@@ -43,6 +43,7 @@
     <li><a href="#risks">⑪ 四大風險</a></li>
     <li><a href="#scores">🎯 總評</a></li>
     <li><a href="#trend">📉 風險趨勢</a></li>
+    <li><a href="#futures-position">📐 外資期貨部位</a></li>
     <li><a href="#active-etf">🔬 主動式ETF</a></li>
     <li><a href="#watchlist">👀 追蹤清單</a></li>
   </ul>
@@ -251,6 +252,30 @@
     </div>
   </section>
 
+  <section class="block" id="futures-position">
+    <div class="block-head"><h2>📐 外資臺股期貨多空部位</h2><span class="hint" id="futpos-hint"></span></div>
+    <div class="card">
+      <p class="note" id="futpos-note" style="margin-bottom:14px"></p>
+      <div class="trend-legend">
+        <span class="key"><span class="sw" style="background:var(--green)"></span>多方未平倉（多單）</span>
+        <span class="key"><span class="sw" style="background:var(--red)"></span>空方未平倉（空單）</span>
+      </div>
+      <div class="trend-chart-wrap" id="futpos-wrap">
+        <div id="futpos-tooltip" class="trend-tooltip"></div>
+        <svg class="trend-chart" id="futpos-svg" viewBox="0 0 680 220"></svg>
+      </div>
+      <details class="trend-table">
+        <summary>顯示完整數據表</summary>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>交易日</th><th class="num">多方未平倉（口）</th><th class="num">空方未平倉（口）</th><th class="num">淨部位（口）</th></tr></thead>
+            <tbody id="futpos-table-body"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
   <section class="block" id="active-etf">
     <div class="block-head"><h2>🔬 主動式ETF動向</h2><span class="hint" id="etf-date"></span></div>
     <div class="card">
@@ -306,6 +331,7 @@
 
 <script src="data/dashboard.js"></script>
 <script src="data/risk-history.js"></script>
+<script src="data/futures-position-history.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
