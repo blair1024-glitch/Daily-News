@@ -21,7 +21,6 @@ const UA =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) " +
   "Chrome/126.0 Safari/537.36 (+Daily-News dashboard bot)";
 const EARLIEST_DATE = "2026-08-25"; // 與 risk-history.js / futures-position-history.js 對齊
-const SETTLE_HOUR = 17; // 與 fetch-global-market.mjs 的門檻一致
 
 function round(v, n = 4) {
   if (v == null || !isFinite(v)) return null;
@@ -34,19 +33,6 @@ function ymdInTz(epochSec, tz) {
     return d.toLocaleDateString("en-CA", { timeZone: tz || "UTC" });
   } catch {
     return d.toISOString().slice(0, 10);
-  }
-}
-function hourInTz(epochSec, tz) {
-  try {
-    const h = new Date(epochSec * 1000).toLocaleString("en-US", {
-      timeZone: tz || "UTC",
-      hour: "2-digit",
-      hour12: false
-    });
-    const n = parseInt(h, 10);
-    return isFinite(n) ? n % 24 : null;
-  } catch {
-    return null;
   }
 }
 function mdLabel(dateIso) {
@@ -118,18 +104,20 @@ async function main() {
   const series = [...byDate].sort(([a], [b]) => a.localeCompare(b));
   if (series.length < 2) throw new Error(`有效日線不足 2 根（${series.length} 根）`);
 
-  // 最後一根是否已收盤：邏輯與 fetch-global-market.mjs 的 fromYahoo() 一致。
-  const nowSec = Math.floor(Date.now() / 1000);
-  const todayEx = ymdInTz(nowSec, tz);
-  const nowHour = hourInTz(nowSec, tz);
-  const beforeEnd = !(nowHour != null && nowHour >= SETTLE_HOUR);
+  // USD/TWD 屬 fetch-global-market.mjs TARGETS 裡的 lastBarUnreliable 標的：
+  // 近 24 小時交易，最後一根日線在抓取當下**一律**視為未收盤，不論時刻為何
+  // ——這與 fetch-global-market.mjs 的 fromYahoo()（opts.lastBarUnreliable
+  // 時 live 恆為 true）完全一致，刻意不做時間判斷。
+  //
+  // 原本這裡用當地時間（SETTLE_HOUR）判斷是否已收盤，結果會比
+  // market-global.js 的 usdtwd.settled 多算進一根——兩份資料對同一天
+  // 的「今日值」出現不一致（實測：market-global 仍停在 12/18 的
+  // 33.0989，這支腳本卻已經把 12/21 的 33.015 當成收定值）。
+  // 既然這組標的已知最後一根會事後修正，一律退用前一根才是安全作法。
   const [lastDate] = series[series.length - 1];
-  const lastBarLive = lastDate > todayEx ? true : lastDate < todayEx ? false : beforeEnd;
-  const settledSeries = lastBarLive ? series.slice(0, -1) : series;
+  const settledSeries = series.slice(0, -1);
 
-  console.log(
-    `  ⌚ tz=${tz} 當地=${todayEx} ${nowHour}時 | 末根=${lastDate} | lastBarLive=${lastBarLive}`
-  );
+  console.log(`  ⌚ tz=${tz} 末根=${lastDate}（一律視為未收盤，退用前一根）`);
 
   const existing = loadExisting();
   const merged = new Map(existing.points.filter((p) => p.date8).map((p) => [p.date8, p]));
