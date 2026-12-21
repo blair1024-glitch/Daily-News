@@ -1635,6 +1635,356 @@ window.FUTURES_POSITION_HISTORY = {
         "longVol": 5424,
         "shortVol": 5810
       }
+    },
+    {
+      "date8": "20261201",
+      "date": "12/1",
+      "foreign": {
+        "longOi": 8143,
+        "shortOi": 118727,
+        "netOi": -110584,
+        "longVol": 61910,
+        "shortVol": 62478
+      },
+      "trust": {
+        "longOi": 109296,
+        "shortOi": 2985,
+        "netOi": 106311,
+        "longVol": 720,
+        "shortVol": 569
+      },
+      "dealer": {
+        "longOi": 2393,
+        "shortOi": 6282,
+        "netOi": -3889,
+        "longVol": 4086,
+        "shortVol": 3983
+      }
+    },
+    {
+      "date8": "20261202",
+      "date": "12/2",
+      "foreign": {
+        "longOi": 7260,
+        "shortOi": 115335,
+        "netOi": -108075,
+        "longVol": 68234,
+        "shortVol": 65731
+      },
+      "trust": {
+        "longOi": 107519,
+        "shortOi": 3070,
+        "netOi": 104449,
+        "longVol": 311,
+        "shortVol": 2173
+      },
+      "dealer": {
+        "longOi": 2110,
+        "shortOi": 6251,
+        "netOi": -4141,
+        "longVol": 4582,
+        "shortVol": 4622
+      }
+    },
+    {
+      "date8": "20261203",
+      "date": "12/3",
+      "foreign": {
+        "longOi": 7650,
+        "shortOi": 114338,
+        "netOi": -106688,
+        "longVol": 55598,
+        "shortVol": 55105
+      },
+      "trust": {
+        "longOi": 108536,
+        "shortOi": 3000,
+        "netOi": 105536,
+        "longVol": 1090,
+        "shortVol": 3
+      },
+      "dealer": {
+        "longOi": 2402,
+        "shortOi": 6382,
+        "netOi": -3980,
+        "longVol": 3786,
+        "shortVol": 3570
+      }
+    },
+    {
+      "date8": "20261204",
+      "date": "12/4",
+      "foreign": {
+        "longOi": 7311,
+        "shortOi": 110897,
+        "netOi": -103586,
+        "longVol": 77527,
+        "shortVol": 74411
+      },
+      "trust": {
+        "longOi": 104730,
+        "shortOi": 3207,
+        "netOi": 101523,
+        "longVol": 104,
+        "shortVol": 4117
+      },
+      "dealer": {
+        "longOi": 3431,
+        "shortOi": 5397,
+        "netOi": -1966,
+        "longVol": 5854,
+        "shortVol": 3738
+      }
+    },
+    {
+      "date8": "20261207",
+      "date": "12/7",
+      "foreign": {
+        "longOi": 9745,
+        "shortOi": 106723,
+        "netOi": -96978,
+        "longVol": 84175,
+        "shortVol": 77544
+      },
+      "trust": {
+        "longOi": 100570,
+        "shortOi": 3534,
+        "netOi": 97036,
+        "longVol": 334,
+        "shortVol": 4821
+      },
+      "dealer": {
+        "longOi": 3216,
+        "shortOi": 5136,
+        "netOi": -1920,
+        "longVol": 5046,
+        "shortVol": 4891
+      }
+    },
+    {
+      "date8": "20261208",
+      "date": "12/8",
+      "foreign": {
+        "longOi": 10551,
+        "shortOi": 107636,
+        "netOi": -97085,
+        "longVol": 61918,
+        "shortVol": 62007
+      },
+      "trust": {
+        "longOi": 100515,
+        "shortOi": 3534,
+        "netOi": 96981,
+        "longVol": 270,
+        "shortVol": 325
+      },
+      "dealer": {
+        "longOi": 2969,
+        "shortOi": 4759,
+        "netOi": -1790,
+        "longVol": 3240,
+        "shortVol": 3087
+      }
+    },
+    {
+      "date8": "20261209",
+      "date": "12/9",
+      "foreign": {
+        "longOi": 10842,
+        "shortOi": 108305,
+        "netOi": -97463,
+        "longVol": 58678,
+        "shortVol": 59046
+      },
+      "trust": {
+        "longOi": 100508,
+        "shortOi": 3620,
+        "netOi": 96888,
+        "longVol": 2976,
+        "shortVol": 3069
+      },
+      "dealer": {
+        "longOi": 3073,
+        "shortOi": 4766,
+        "netOi": -1693,
+        "longVol": 4077,
+        "shortVol": 3938
+      }
+    },
+    {
+      "date8": "20261210",
+      "date": "12/10",
+      "foreign": {
+        "longOi": 9739,
+        "shortOi": 109740,
+        "netOi": -100001,
+        "longVol": 68993,
+        "shortVol": 71533
+      },
+      "trust": {
+        "longOi": 102704,
+        "shortOi": 3523,
+        "netOi": 99181,
+        "longVol": 4760,
+        "shortVol": 2467
+      },
+      "dealer": {
+        "longOi": 2577,
+        "shortOi": 4864,
+        "netOi": -2287,
+        "longVol": 3703,
+        "shortVol": 4250
+      }
+    },
+    {
+      "date8": "20261211",
+      "date": "12/11",
+      "foreign": {
+        "longOi": 11818,
+        "shortOi": 108471,
+        "netOi": -96653,
+        "longVol": 100156,
+        "shortVol": 96770
+      },
+      "trust": {
+        "longOi": 98674,
+        "shortOi": 3939,
+        "netOi": 94735,
+        "longVol": 9581,
+        "shortVol": 14027
+      },
+      "dealer": {
+        "longOi": 4045,
+        "shortOi": 3649,
+        "netOi": 396,
+        "longVol": 10379,
+        "shortVol": 7766
+      }
+    },
+    {
+      "date8": "20261214",
+      "date": "12/14",
+      "foreign": {
+        "longOi": 13603,
+        "shortOi": 105535,
+        "netOi": -91932,
+        "longVol": 130666,
+        "shortVol": 127215
+      },
+      "trust": {
+        "longOi": 100965,
+        "shortOi": 3890,
+        "netOi": 97075,
+        "longVol": 48264,
+        "shortVol": 45924
+      },
+      "dealer": {
+        "longOi": 2269,
+        "shortOi": 4504,
+        "netOi": -2235,
+        "longVol": 5932,
+        "shortVol": 8540
+      }
+    },
+    {
+      "date8": "20261215",
+      "date": "12/15",
+      "foreign": {
+        "longOi": 13557,
+        "shortOi": 106986,
+        "netOi": -93429,
+        "longVol": 105845,
+        "shortVol": 107312
+      },
+      "trust": {
+        "longOi": 96366,
+        "shortOi": 4101,
+        "netOi": 92265,
+        "longVol": 38614,
+        "shortVol": 43424
+      },
+      "dealer": {
+        "longOi": 4261,
+        "shortOi": 3886,
+        "netOi": 375,
+        "longVol": 9087,
+        "shortVol": 6539
+      }
+    },
+    {
+      "date8": "20261216",
+      "date": "12/16",
+      "foreign": {
+        "longOi": 6211,
+        "shortOi": 105782,
+        "netOi": -99571,
+        "longVol": 79785,
+        "shortVol": 88257
+      },
+      "trust": {
+        "longOi": 98642,
+        "shortOi": 3816,
+        "netOi": 94826,
+        "longVol": 4389,
+        "shortVol": 1828
+      },
+      "dealer": {
+        "longOi": 3123,
+        "shortOi": 3003,
+        "netOi": 120,
+        "longVol": 10923,
+        "shortVol": 11174
+      }
+    },
+    {
+      "date8": "20261217",
+      "date": "12/17",
+      "foreign": {
+        "longOi": 4781,
+        "shortOi": 106716,
+        "netOi": -101935,
+        "longVol": 60966,
+        "shortVol": 63375
+      },
+      "trust": {
+        "longOi": 103167,
+        "shortOi": 3391,
+        "netOi": 99776,
+        "longVol": 5162,
+        "shortVol": 212
+      },
+      "dealer": {
+        "longOi": 2129,
+        "shortOi": 3284,
+        "netOi": -1155,
+        "longVol": 2941,
+        "shortVol": 4184
+      }
+    },
+    {
+      "date8": "20261218",
+      "date": "12/18",
+      "foreign": {
+        "longOi": 3820,
+        "shortOi": 108451,
+        "netOi": -104631,
+        "longVol": 65593,
+        "shortVol": 68476
+      },
+      "trust": {
+        "longOi": 103940,
+        "shortOi": 3391,
+        "netOi": 100549,
+        "longVol": 1058,
+        "shortVol": 285
+      },
+      "dealer": {
+        "longOi": 1688,
+        "shortOi": 3859,
+        "netOi": -2171,
+        "longVol": 4480,
+        "shortVol": 5501
+      }
     }
   ]
 };
