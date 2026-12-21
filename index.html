@@ -44,6 +44,7 @@
     <li><a href="#scores">🎯 總評</a></li>
     <li><a href="#trend">📉 風險趨勢</a></li>
     <li><a href="#futures-position">📐 外資期貨部位</a></li>
+    <li><a href="#usdtwd">💱 美元兌台幣</a></li>
     <li><a href="#active-etf">🔬 主動式ETF</a></li>
     <li><a href="#watchlist">👀 追蹤清單</a></li>
   </ul>
@@ -276,6 +277,26 @@
     </div>
   </section>
 
+  <section class="block" id="usdtwd">
+    <div class="block-head"><h2>💱 美元兌台幣（USD/TWD）</h2><span class="hint" id="usdtwd-hint"></span></div>
+    <div class="card">
+      <p class="note" id="usdtwd-note" style="margin-bottom:14px"></p>
+      <div class="trend-chart-wrap" id="usdtwd-wrap">
+        <div id="usdtwd-tooltip" class="trend-tooltip"></div>
+        <svg class="trend-chart" id="usdtwd-svg" viewBox="0 0 680 190"></svg>
+      </div>
+      <details class="trend-table">
+        <summary>顯示完整數據表</summary>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>交易日</th><th class="num">USD/TWD 收盤</th><th class="num">單日變動</th></tr></thead>
+            <tbody id="usdtwd-table-body"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
   <section class="block" id="active-etf">
     <div class="block-head"><h2>🔬 主動式ETF動向</h2><span class="hint" id="etf-date"></span></div>
     <div class="card">
@@ -332,6 +353,7 @@
 <script src="data/dashboard.js"></script>
 <script src="data/risk-history.js"></script>
 <script src="data/futures-position-history.js"></script>
+<script src="data/usdtwd-history.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

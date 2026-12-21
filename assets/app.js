@@ -590,6 +590,134 @@
     hit.addEventListener("pointerleave", hideAll);
   })();
 
+  // ---- 💱 usdtwd（美元兌台幣歷史日線）-------------------------------------
+  (function renderUsdTwd() {
+    var UH = window.USDTWD_HISTORY;
+    var pts = UH && UH.points ? UH.points : [];
+    var section = el("usdtwd");
+    if (!pts.length) { if (section) section.hidden = true; return; }
+
+    var last = pts[pts.length - 1];
+    var prev = pts.length > 1 ? pts[pts.length - 2] : null;
+    var lastChg = prev ? last.close - prev.close : null;
+    el("usdtwd-hint").textContent =
+      "今日 " + last.close.toFixed(4) + (lastChg != null ? "（" + (lastChg >= 0 ? "+" : "") + lastChg.toFixed(4) + "）" : "") +
+      "　·　" + pts.length + " 個交易日";
+    el("usdtwd-note").textContent = UH.note || "";
+
+    html(el("usdtwd-table-body"), pts.map(function (p, i) {
+      var chg = i > 0 ? p.close - pts[i - 1].close : null;
+      var chgSign = chg != null && chg >= 0 ? "+" : "";
+      return "<tr>" +
+        "<td>" + esc(p.date) + "</td>" +
+        '<td class="num">' + p.close.toFixed(4) + "</td>" +
+        '<td class="num">' + (chg != null ? chgSign + chg.toFixed(4) : "—") + "</td>" +
+      "</tr>";
+    }).join(""));
+
+    var PAD_L = 52, PAD_R = 12, PAD_T = 14, PAD_B = 22;
+    function xScale(i, W) { return PAD_L + (i / (pts.length - 1)) * (W - PAD_L - PAD_R); }
+
+    var svg = el("usdtwd-svg");
+    var vb = svg.getAttribute("viewBox").split(" ");
+    var W = Number(vb[2]), H = Number(vb[3]);
+
+    var closes = pts.map(function (p) { return p.close; });
+    var min = Math.min.apply(null, closes), max = Math.max.apply(null, closes);
+    var pad = (max - min) * 0.18 || max * 0.02;
+    var lo = min - pad, hi = max + pad;
+    function y(v) { return PAD_T + (1 - (v - lo) / (hi - lo)) * (H - PAD_T - PAD_B); }
+
+    function niceTicks(a, b, count) {
+      var span = b - a, rawStep = span / count;
+      var mag = Math.pow(10, Math.floor(Math.log(rawStep) / Math.LN10));
+      var norm = rawStep / mag, step;
+      if (norm < 1.5) step = 1 * mag;
+      else if (norm < 3) step = 2 * mag;
+      else if (norm < 7) step = 5 * mag;
+      else step = 10 * mag;
+      var ticks = [], t = Math.ceil(a / step) * step;
+      for (; t <= b + 1e-9; t += step) ticks.push(Math.round(t * 100) / 100);
+      return ticks;
+    }
+
+    var out = "";
+    niceTicks(lo, hi, 4).forEach(function (t) {
+      var yy = y(t);
+      out += '<line class="trend-grid" x1="' + PAD_L + '" y1="' + yy + '" x2="' + (W - PAD_R) + '" y2="' + yy + '"></line>';
+      out += '<text class="trend-axis-label" x="' + (PAD_L - 6) + '" y="' + (yy + 3) + '" text-anchor="end">' + t.toFixed(2) + "</text>";
+    });
+    out += '<line class="trend-baseline" x1="' + PAD_L + '" y1="' + (H - PAD_B) + '" x2="' + (W - PAD_R) + '" y2="' + (H - PAD_B) + '"></line>';
+
+    var lastShown = -Infinity;
+    pts.forEach(function (p, i) {
+      var isLast = i === pts.length - 1;
+      if ((i % 4 === 0 && i - lastShown >= 3) || (isLast && i - lastShown >= 4)) {
+        out += '<text class="trend-axis-label" x="' + xScale(i, W) + '" y="' + (H - 6) + '" text-anchor="middle">' + esc(p.date) + "</text>";
+        lastShown = i;
+      }
+    });
+
+    var linePts = pts.map(function (p, i) { return xScale(i, W) + "," + y(p.close); }).join(" L ");
+    out += '<path class="trend-area-taiex" d="M ' + xScale(0, W) + "," + (H - PAD_B) +
+           " L " + linePts + " L " + xScale(pts.length - 1, W) + "," + (H - PAD_B) + ' Z"></path>';
+    out += '<path class="trend-line-taiex" d="M ' + linePts + '"></path>';
+    pts.forEach(function (p, i) {
+      out += '<circle class="trend-dot-ring" cx="' + xScale(i, W) + '" cy="' + y(p.close) + '" r="5"></circle>';
+      out += '<circle class="trend-dot-taiex" cx="' + xScale(i, W) + '" cy="' + y(p.close) + '" r="3.4"></circle>';
+    });
+    var lastI = pts.length - 1;
+    out += '<text class="trend-end-label" x="' + xScale(lastI, W) + '" y="' + (y(pts[lastI].close) - 10) + '" text-anchor="end">' +
+      pts[lastI].close.toFixed(4) + "</text>";
+
+    out += '<line class="trend-crosshair" id="usdtwd-ch" x1="0" y1="' + PAD_T + '" x2="0" y2="' + (H - PAD_B) + '"></line>';
+    out += '<rect class="trend-hit" id="usdtwd-hit" x="' + PAD_L + '" y="0" width="' + (W - PAD_L - PAD_R) + '" height="' + H + '"></rect>';
+    svg.innerHTML = out;
+
+    var tooltip = el("usdtwd-tooltip");
+    var wrap = el("usdtwd-wrap");
+    var ch = el("usdtwd-ch");
+    var hit = el("usdtwd-hit");
+
+    function nearestIndex(clientX) {
+      var rect = hit.getBoundingClientRect();
+      var plotW = W - PAD_L - PAD_R;
+      var scale = plotW / rect.width;
+      var localX = PAD_L + (clientX - rect.left) * scale;
+      var best = 0, bestDist = Infinity;
+      pts.forEach(function (_, i) {
+        var dist = Math.abs(xScale(i, W) - localX);
+        if (dist < bestDist) { bestDist = dist; best = i; }
+      });
+      return best;
+    }
+    function showAt(i) {
+      var xx = xScale(i, W);
+      ch.setAttribute("x1", xx); ch.setAttribute("x2", xx); ch.style.opacity = 1;
+      var chg = i > 0 ? pts[i].close - pts[i - 1].close : null;
+      var chgSign = chg != null && chg >= 0 ? "+" : "";
+      html(tooltip,
+        '<div class="tt-date">' + esc(pts[i].date) + "</div>" +
+        '<div class="tt-row"><span class="tt-key" style="background:var(--accent-2)"></span>USD/TWD' +
+          '<span class="tt-val">' + pts[i].close.toFixed(4) + "</span></div>" +
+        (chg != null ?
+          '<div class="tt-row"><span class="tt-key" style="background:var(--text-faint)"></span>單日變動' +
+            '<span class="tt-val">' + chgSign + chg.toFixed(4) + "</span></div>" : "")
+      );
+      tooltip.style.opacity = 1;
+      var svgRect = svg.getBoundingClientRect();
+      var wrapRect = wrap.getBoundingClientRect();
+      var ratio = svgRect.width / W;
+      var left = xx * ratio + 12;
+      if (left + 190 > wrapRect.width) left = xx * ratio - 190 - 12;
+      tooltip.style.left = left + "px";
+      tooltip.style.top = "0px";
+    }
+    function hideAll() { ch.style.opacity = 0; tooltip.style.opacity = 0; }
+    hit.addEventListener("pointermove", function (e) { showAt(nearestIndex(e.clientX)); });
+    hit.addEventListener("pointerleave", hideAll);
+  })();
+
   // ---- 🔬 active-etf（主動式ETF動向：台股型／海外型分開統計）--------------
   (function activeEtf() {
     var ae = D.activeEtf;
