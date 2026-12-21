@@ -6,8 +6,8 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-21T05:13:13.759Z",
-  "tradeDate": "20261218",
+  "fetchedAt": "2026-12-21T20:04:41.930Z",
+  "tradeDate": "20261221",
   "marketOpen": true,
   "okCount": 5,
   "totalCount": 5,
@@ -16,45 +16,45 @@ window.MARKET_AUTO = {
       "ok": true,
       "source": "TWSE MI_MARGN",
       "value": {
-        "date": "20261218",
+        "date": "20261221",
         "financingAmountYi": {
-          "prevBalance": 4245.27,
-          "balance": 4219.64,
-          "change": -25.63,
+          "prevBalance": 4219.72,
+          "balance": 4240.06,
+          "change": 20.34,
           "raw": [
             "融資金額(仟元)",
-            "22,555,592",
-            "24,050,594",
-            "1,067,139",
-            "424,526,530",
-            "421,964,389"
+            "18,630,480",
+            "16,286,557",
+            "310,437",
+            "421,972,224",
+            "424,005,710"
           ]
         },
         "shortSellingAmountYi": null,
         "financingUnits": {
-          "prevBalance": 8530791,
-          "balance": 8473853,
-          "change": -56938,
+          "prevBalance": 8474049,
+          "balance": 8464746,
+          "change": -9303,
           "raw": [
             "融資(交易單位)",
-            "337,843",
-            "380,785",
-            "13,996",
-            "8,530,791",
-            "8,473,853"
+            "282,260",
+            "284,124",
+            "7,439",
+            "8,474,049",
+            "8,464,746"
           ]
         },
         "shortSellingUnits": {
-          "prevBalance": 186581,
-          "balance": 187985,
-          "change": 1404,
+          "prevBalance": 187983,
+          "balance": 192975,
+          "change": 4992,
           "raw": [
             "融券(交易單位)",
-            "20,817",
-            "29,688",
-            "7,467",
-            "186,581",
-            "187,985"
+            "18,118",
+            "28,559",
+            "5,449",
+            "187,983",
+            "192,975"
           ]
         },
         "summaryLabels": [
@@ -68,15 +68,15 @@ window.MARKET_AUTO = {
       "ok": true,
       "source": "TWSE BFI82U",
       "value": {
-        "date": "20261218",
+        "date": "20261221",
         "unit": "億元",
-        "foreign": 207.71,
-        "investmentTrust": -10.82,
-        "dealer": 17.81,
-        "dealerSelf": 29.38,
-        "dealerHedge": -11.57,
-        "total": 214.7,
-        "checksum": 214.7,
+        "foreign": 505.59,
+        "investmentTrust": 41.8,
+        "dealer": 97.82,
+        "dealerSelf": 75.08,
+        "dealerHedge": 22.74,
+        "total": 645.21,
+        "checksum": 645.21,
         "checksumDelta": 0,
         "unitNames": [
           "自營商(自行買賣)",
@@ -92,24 +92,24 @@ window.MARKET_AUTO = {
       "ok": true,
       "source": "TWSE FMTQIK",
       "value": {
-        "date": "20261218",
-        "requestedDate": "20261218",
+        "date": "20261221",
+        "requestedDate": "20261221",
         "matchedRequest": true,
-        "rocDate": "115/12/18",
-        "turnoverYi": 10597.04,
-        "taiexClose": 38437.38,
-        "taiexChange": 170.15
+        "rocDate": "115/12/21",
+        "turnoverYi": 7536.53,
+        "taiexClose": 39520.69,
+        "taiexChange": 1083.31
       }
     },
     "otcTpex": {
       "ok": true,
       "source": "TPEx OpenAPI",
       "value": {
-        "date": "20261218",
+        "date": "20261221",
         "index": {
-          "close": 300.16,
+          "close": 304.8,
           "source": "TWSE MIS getStockInfo（otc_o00.tw）",
-          "field": "y",
+          "field": "z",
           "misDate": "20261221",
           "open": 301.45,
           "high": 305.23,
@@ -118,26 +118,29 @@ window.MARKET_AUTO = {
           "name": "櫃買指數"
         },
         "indexCross": {
-          "taiexFromMis": 38437.38,
-          "field": "y",
+          "taiexFromMis": 39520.69,
+          "field": "z",
           "misDate": "20261221"
         },
-        "turnoverYi": 1951.75,
-        "quoteCount": 13675
+        "turnoverYi": 1454.81,
+        "quoteCount": 13694,
+        "notes": [
+          "quotes 第 1 次 → fetch failed"
+        ]
       }
     },
     "txfTaifex": {
       "ok": true,
       "source": "TAIFEX futDataDown",
       "value": {
-        "date": "20261218",
+        "date": "20261221",
         "contractMonth": "202701",
-        "close": 38757,
-        "change": 220,
-        "volume": 71265,
-        "openInterest": 123886,
+        "close": 39873,
+        "change": 1144,
+        "volume": 53505,
+        "openInterest": 126195,
         "session": "一般",
-        "rowCount": 23,
+        "rowCount": 19,
         "header": [
           "交易日期",
           "契約",
