@@ -424,7 +424,7 @@ window.USDTWD_HISTORY = {
     {
       "date8": "20261221",
       "date": "12/21",
-      "close": 33.022
+      "close": 33.015
     }
   ]
 };
