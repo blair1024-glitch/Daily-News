@@ -7,7 +7,7 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2026-12-21T23:39:07.635Z",
+  "fetchedAt": "2026-12-22T04:04:24.402Z",
   "date": "20261222",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 16,
@@ -91,32 +91,7 @@ window.ACTIVE_ETF = {
           "shares": 1000000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "3037",
-            "name": "欣興",
-            "action": "增持",
-            "sharesChange": 320000,
-            "weightChange": 0.17
-          },
-          {
-            "code": "6669",
-            "name": "緯穎",
-            "action": "增持",
-            "sharesChange": 230000,
-            "weightChange": 0.56
-          },
-          {
-            "code": "3711",
-            "name": "日月光投控",
-            "action": "增持",
-            "sharesChange": 250000,
-            "weightChange": 0.21
-          }
-        ]
-      }
+      "diff": null
     },
     "00980A": {
       "ok": true,
@@ -196,10 +171,7 @@ window.ACTIVE_ETF = {
           "shares": 969000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00981A": {
       "ok": true,
@@ -279,10 +251,7 @@ window.ACTIVE_ETF = {
           "shares": 2813000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00982A": {
       "ok": true,
@@ -362,25 +331,7 @@ window.ACTIVE_ETF = {
           "shares": 301000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "5536",
-            "name": "聖暉*",
-            "action": "新增",
-            "sharesChange": 1574000,
-            "weightChange": 2.83
-          },
-          {
-            "code": "3711",
-            "name": "日月光投控",
-            "action": "剔除",
-            "sharesChange": -1888000,
-            "weightChange": -2.55
-          }
-        ]
-      }
+      "diff": null
     },
     "00984A": {
       "ok": true,
@@ -460,10 +411,7 @@ window.ACTIVE_ETF = {
           "shares": 3095000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00985A": {
       "ok": true,
@@ -543,10 +491,7 @@ window.ACTIVE_ETF = {
           "shares": 124000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00987A": {
       "ok": true,
@@ -626,46 +571,7 @@ window.ACTIVE_ETF = {
           "shares": 116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "增持",
-            "sharesChange": 16000,
-            "weightChange": 2.27
-          },
-          {
-            "code": "9933",
-            "name": "中鼎",
-            "action": "新增",
-            "sharesChange": 1488000,
-            "weightChange": 5.22
-          },
-          {
-            "code": "3264",
-            "name": "欣銓",
-            "action": "新增",
-            "sharesChange": 530000,
-            "weightChange": 4.75
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "剔除",
-            "sharesChange": -21000,
-            "weightChange": -4.9
-          },
-          {
-            "code": "1303",
-            "name": "南亞",
-            "action": "剔除",
-            "sharesChange": -317000,
-            "weightChange": -3.81
-          }
-        ]
-      }
+      "diff": null
     },
     "00991A": {
       "ok": true,
@@ -745,18 +651,7 @@ window.ACTIVE_ETF = {
           "shares": 480000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "2345",
-            "name": "智邦",
-            "action": "增持",
-            "sharesChange": 50000,
-            "weightChange": 0.11
-          }
-        ]
-      }
+      "diff": null
     },
     "00992A": {
       "ok": true,
@@ -836,10 +731,7 @@ window.ACTIVE_ETF = {
           "shares": 252000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00993A": {
       "ok": true,
@@ -919,10 +811,7 @@ window.ACTIVE_ETF = {
           "shares": 38000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00994A": {
       "ok": true,
@@ -1002,10 +891,7 @@ window.ACTIVE_ETF = {
           "shares": 17500
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00995A": {
       "ok": true,
@@ -1085,25 +971,7 @@ window.ACTIVE_ETF = {
           "shares": 54000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "3711",
-            "name": "日月光投控",
-            "action": "增持",
-            "sharesChange": 34000,
-            "weightChange": 0.74
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "減持",
-            "sharesChange": -5000,
-            "weightChange": -1.06
-          }
-        ]
-      }
+      "diff": null
     },
     "00983A": {
       "ok": true,
@@ -1113,102 +981,77 @@ window.ACTIVE_ETF = {
       "fetchedDate": "20261222",
       "holdings": [
         {
-          "code": "SPCX",
-          "name": "SpaceX",
-          "exchange": "US",
-          "weightPct": 8.76,
-          "shares": 14334
-        },
-        {
           "code": "TSLA",
           "name": "Tesla",
           "exchange": "US",
-          "weightPct": 8.72,
+          "weightPct": 8.46,
           "shares": 5580
+        },
+        {
+          "code": "SPCX",
+          "name": "SpaceX",
+          "exchange": "US",
+          "weightPct": 8.42,
+          "shares": 14334
         },
         {
           "code": "SHOP",
           "name": "Shopify",
           "exchange": "US",
-          "weightPct": 5.44,
+          "weightPct": 5.55,
           "shares": 8253
-        },
-        {
-          "code": "AMD",
-          "name": "AMD",
-          "exchange": "US",
-          "weightPct": 5.14,
-          "shares": 2523
         },
         {
           "code": "AMZN",
           "name": "Amazon",
           "exchange": "US",
-          "weightPct": 5.07,
+          "weightPct": 5.03,
           "shares": 4823
+        },
+        {
+          "code": "AMD",
+          "name": "AMD",
+          "exchange": "US",
+          "weightPct": 4.93,
+          "shares": 2523
         },
         {
           "code": "META",
           "name": "Meta",
           "exchange": "US",
-          "weightPct": 4.86,
+          "weightPct": 4.8,
           "shares": 1716
         },
         {
           "code": "PLTR",
           "name": "Palantir Technologies",
           "exchange": "US",
-          "weightPct": 4.59,
+          "weightPct": 4.53,
           "shares": 5649
         },
         {
           "code": "TEM",
           "name": "Tempus",
           "exchange": "US",
-          "weightPct": 4.42,
+          "weightPct": 4.52,
           "shares": 16411
         },
         {
           "code": "TSM",
           "name": "TSMC(ADR)",
           "exchange": "US",
-          "weightPct": 3.99,
-          "shares": 2826
+          "weightPct": 4.12,
+          "shares": 2974
         },
         {
           "code": "MSFT",
           "name": "Microsoft",
           "exchange": "US",
-          "weightPct": 3.87,
+          "weightPct": 3.82,
           "shares": 2153
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "AMD",
-            "name": "AMD",
-            "action": "增持",
-            "sharesChange": 73,
-            "weightChange": 0.42
-          },
-          {
-            "code": "TSM",
-            "name": "TSMC(ADR)",
-            "action": "新增",
-            "sharesChange": 2826,
-            "weightChange": 3.99
-          },
-          {
-            "code": "GOOG",
-            "name": "Alphabet - Class C Capital Stock",
-            "action": "剔除",
-            "sharesChange": -3073,
-            "weightChange": -3.42
-          }
-        ]
-      }
+      "diff": null
     },
     "00986A": {
       "ok": true,
@@ -1288,10 +1131,7 @@ window.ACTIVE_ETF = {
           "shares": 780
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": []
-      }
+      "diff": null
     },
     "00990A": {
       "ok": true,
@@ -1371,32 +1211,7 @@ window.ACTIVE_ETF = {
           "shares": 131263
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "PLTR",
-            "name": "Palantir Technologies",
-            "action": "增持",
-            "sharesChange": 20200,
-            "weightChange": 0.62
-          },
-          {
-            "code": "CRWD",
-            "name": "CrowdStrike Holdings",
-            "action": "新增",
-            "sharesChange": 131263,
-            "weightChange": 4.13
-          },
-          {
-            "code": "AVGO",
-            "name": "Broadcom",
-            "action": "剔除",
-            "sharesChange": -84680,
-            "weightChange": -4.18
-          }
-        ]
-      }
+      "diff": null
     },
     "00997A": {
       "ok": true,
@@ -1476,227 +1291,23 @@ window.ACTIVE_ETF = {
           "shares": 41873
         }
       ],
-      "diff": {
-        "prevAsOf": "20261219",
-        "changes": [
-          {
-            "code": "PLTR",
-            "name": "Palantir Technologies",
-            "action": "新增",
-            "sharesChange": 69089,
-            "weightChange": 5.02
-          },
-          {
-            "code": "META",
-            "name": "Meta",
-            "action": "新增",
-            "sharesChange": 16095,
-            "weightChange": 4.08
-          },
-          {
-            "code": "PANW",
-            "name": "Palo Alto",
-            "action": "新增",
-            "sharesChange": 22077,
-            "weightChange": 3.83
-          },
-          {
-            "code": "MU",
-            "name": "Micron",
-            "action": "剔除",
-            "sharesChange": -19200,
-            "weightChange": -5.79
-          },
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "剔除",
-            "sharesChange": -132000,
-            "weightChange": -3.03
-          },
-          {
-            "code": "NVDA",
-            "name": "NVIDIA",
-            "action": "剔除",
-            "sharesChange": -58576,
-            "weightChange": -2.72
-          }
-        ]
-      }
+      "diff": null
     }
   },
   "summaryTw": {
-    "fundsWithDiff": 12,
-    "totalActiveStocks": 10,
-    "topBought": [
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "fundsUp": 2,
-        "fundsDown": 1,
-        "totalSharesChange": -1604000
-      },
-      {
-        "code": "5536",
-        "name": "聖暉*",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1574000
-      },
-      {
-        "code": "9933",
-        "name": "中鼎",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1488000
-      },
-      {
-        "code": "3264",
-        "name": "欣銓",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 530000
-      },
-      {
-        "code": "3037",
-        "name": "欣興",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 320000
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 230000
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 50000
-      },
-      {
-        "code": "2330",
-        "name": "台積電",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 16000
-      }
-    ],
-    "topSold": [
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "fundsUp": 0,
-        "fundsDown": 2,
-        "totalSharesChange": -26000
-      },
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "fundsUp": 2,
-        "fundsDown": 1,
-        "totalSharesChange": -1604000
-      },
-      {
-        "code": "1303",
-        "name": "南亞",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -317000
-      }
-    ],
-    "concentrationPct": 61.54,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   },
   "summaryOverseas": {
-    "fundsWithDiff": 4,
-    "totalActiveStocks": 11,
-    "topBought": [
-      {
-        "code": "PLTR",
-        "name": "Palantir Technologies",
-        "fundsUp": 2,
-        "fundsDown": 0,
-        "totalSharesChange": 89289
-      },
-      {
-        "code": "CRWD",
-        "name": "CrowdStrike Holdings",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 131263
-      },
-      {
-        "code": "PANW",
-        "name": "Palo Alto",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 22077
-      },
-      {
-        "code": "META",
-        "name": "Meta",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 16095
-      },
-      {
-        "code": "TSM",
-        "name": "TSMC(ADR)",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 2826
-      },
-      {
-        "code": "AMD",
-        "name": "AMD",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 73
-      }
-    ],
-    "topSold": [
-      {
-        "code": "2330",
-        "name": "台積電",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -132000
-      },
-      {
-        "code": "AVGO",
-        "name": "Broadcom",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -84680
-      },
-      {
-        "code": "NVDA",
-        "name": "NVIDIA",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -58576
-      },
-      {
-        "code": "MU",
-        "name": "Micron",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -19200
-      },
-      {
-        "code": "GOOG",
-        "name": "Alphabet - Class C Capital Stock",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -3073
-      }
-    ],
-    "concentrationPct": 50,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   }
 };
