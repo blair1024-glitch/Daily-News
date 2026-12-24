@@ -2060,6 +2060,31 @@ window.FUTURES_POSITION_HISTORY = {
         "longVol": 6110,
         "shortVol": 4785
       }
+    },
+    {
+      "date8": "20261224",
+      "date": "12/24",
+      "foreign": {
+        "longOi": 6071,
+        "shortOi": 105555,
+        "netOi": -99484,
+        "longVol": 50158,
+        "shortVol": 51625
+      },
+      "trust": {
+        "longOi": 102353,
+        "shortOi": 3736,
+        "netOi": 98617,
+        "longVol": 2283,
+        "shortVol": 31
+      },
+      "dealer": {
+        "longOi": 1749,
+        "shortOi": 4420,
+        "netOi": -2671,
+        "longVol": 1875,
+        "shortVol": 2521
+      }
     }
   ]
 };
