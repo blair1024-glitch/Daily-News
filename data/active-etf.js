@@ -7,7 +7,7 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2026-12-24T23:36:29.715Z",
+  "fetchedAt": "2026-12-25T03:18:14.680Z",
   "date": "20261225",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 16,
@@ -91,18 +91,7 @@ window.ACTIVE_ETF = {
           "shares": 1000000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "6669",
-            "name": "緯穎",
-            "action": "增持",
-            "sharesChange": 120000,
-            "weightChange": 0.38
-          }
-        ]
-      }
+      "diff": null
     },
     "00980A": {
       "ok": true,
@@ -182,25 +171,7 @@ window.ACTIVE_ETF = {
           "shares": 969000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "6213",
-            "name": "聯茂",
-            "action": "新增",
-            "sharesChange": 969000,
-            "weightChange": 2.83
-          },
-          {
-            "code": "3711",
-            "name": "日月光投控",
-            "action": "剔除",
-            "sharesChange": -771000,
-            "weightChange": -2.81
-          }
-        ]
-      }
+      "diff": null
     },
     "00981A": {
       "ok": true,
@@ -280,25 +251,7 @@ window.ACTIVE_ETF = {
           "shares": 8106000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "2308",
-            "name": "台達電",
-            "action": "新增",
-            "sharesChange": 8106000,
-            "weightChange": 3.56
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "剔除",
-            "sharesChange": -2813000,
-            "weightChange": -3.68
-          }
-        ]
-      }
+      "diff": null
     },
     "00982A": {
       "ok": true,
@@ -378,18 +331,7 @@ window.ACTIVE_ETF = {
           "shares": 270000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "2316",
-            "name": "楠梓電",
-            "action": "增持",
-            "sharesChange": 479000,
-            "weightChange": 0.42
-          }
-        ]
-      }
+      "diff": null
     },
     "00984A": {
       "ok": true,
@@ -469,10 +411,7 @@ window.ACTIVE_ETF = {
           "shares": 3095000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00985A": {
       "ok": true,
@@ -552,10 +491,7 @@ window.ACTIVE_ETF = {
           "shares": 121000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00987A": {
       "ok": true,
@@ -635,25 +571,7 @@ window.ACTIVE_ETF = {
           "shares": 116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "3037",
-            "name": "欣興",
-            "action": "新增",
-            "sharesChange": 116000,
-            "weightChange": 4.15
-          },
-          {
-            "code": "6223",
-            "name": "旺矽",
-            "action": "剔除",
-            "sharesChange": -21000,
-            "weightChange": -4.09
-          }
-        ]
-      }
+      "diff": null
     },
     "00991A": {
       "ok": true,
@@ -733,10 +651,7 @@ window.ACTIVE_ETF = {
           "shares": 1450000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00992A": {
       "ok": true,
@@ -816,10 +731,7 @@ window.ACTIVE_ETF = {
           "shares": 2691000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00993A": {
       "ok": true,
@@ -899,10 +811,7 @@ window.ACTIVE_ETF = {
           "shares": 38000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00994A": {
       "ok": true,
@@ -982,10 +891,7 @@ window.ACTIVE_ETF = {
           "shares": 17500
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00995A": {
       "ok": true,
@@ -1065,32 +971,7 @@ window.ACTIVE_ETF = {
           "shares": 24000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "2330",
-            "name": "台積電",
-            "action": "減持",
-            "sharesChange": -3000,
-            "weightChange": -0.19
-          },
-          {
-            "code": "2308",
-            "name": "台達電",
-            "action": "新增",
-            "sharesChange": 97000,
-            "weightChange": 3.06
-          },
-          {
-            "code": "6510",
-            "name": "精測",
-            "action": "剔除",
-            "sharesChange": -54000,
-            "weightChange": -2.89
-          }
-        ]
-      }
+      "diff": null
     },
     "00983A": {
       "ok": true,
@@ -1170,10 +1051,7 @@ window.ACTIVE_ETF = {
           "shares": 2153
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00986A": {
       "ok": true,
@@ -1253,39 +1131,7 @@ window.ACTIVE_ETF = {
           "shares": 1200
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": [
-          {
-            "code": "PLTR",
-            "name": "Palantir Technologies",
-            "action": "新增",
-            "sharesChange": 2300,
-            "weightChange": 3.39
-          },
-          {
-            "code": "NET",
-            "name": "Cloudflare",
-            "action": "新增",
-            "sharesChange": 1200,
-            "weightChange": 3.37
-          },
-          {
-            "code": "MU",
-            "name": "Micron",
-            "action": "剔除",
-            "sharesChange": -800,
-            "weightChange": -4.42
-          },
-          {
-            "code": "LITE",
-            "name": "Lumentum",
-            "action": "剔除",
-            "sharesChange": -780,
-            "weightChange": -3.53
-          }
-        ]
-      }
+      "diff": null
     },
     "00990A": {
       "ok": true,
@@ -1365,10 +1211,7 @@ window.ACTIVE_ETF = {
           "shares": 154100
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     },
     "00997A": {
       "ok": true,
@@ -1448,121 +1291,23 @@ window.ACTIVE_ETF = {
           "shares": 19946
         }
       ],
-      "diff": {
-        "prevAsOf": "20261224",
-        "changes": []
-      }
+      "diff": null
     }
   },
   "summaryTw": {
-    "fundsWithDiff": 12,
-    "totalActiveStocks": 9,
-    "topBought": [
-      {
-        "code": "2308",
-        "name": "台達電",
-        "fundsUp": 2,
-        "fundsDown": 0,
-        "totalSharesChange": 8203000
-      },
-      {
-        "code": "6213",
-        "name": "聯茂",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 969000
-      },
-      {
-        "code": "2316",
-        "name": "楠梓電",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 479000
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 120000
-      },
-      {
-        "code": "3037",
-        "name": "欣興",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 116000
-      }
-    ],
-    "topSold": [
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "fundsUp": 0,
-        "fundsDown": 2,
-        "totalSharesChange": -2834000
-      },
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -771000
-      },
-      {
-        "code": "6510",
-        "name": "精測",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -54000
-      },
-      {
-        "code": "2330",
-        "name": "台積電",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -3000
-      }
-    ],
-    "concentrationPct": 63.64,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   },
   "summaryOverseas": {
-    "fundsWithDiff": 4,
-    "totalActiveStocks": 4,
-    "topBought": [
-      {
-        "code": "PLTR",
-        "name": "Palantir Technologies",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 2300
-      },
-      {
-        "code": "NET",
-        "name": "Cloudflare",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1200
-      }
-    ],
-    "topSold": [
-      {
-        "code": "MU",
-        "name": "Micron",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -800
-      },
-      {
-        "code": "LITE",
-        "name": "Lumentum",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -780
-      }
-    ],
-    "concentrationPct": 100,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   }
 };
