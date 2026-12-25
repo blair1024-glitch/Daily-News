@@ -6,10 +6,10 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-24T17:33:58.204Z",
+  "fetchedAt": "2026-12-25T02:54:17.649Z",
   "tradeDate": "20261224",
   "marketOpen": true,
-  "okCount": 5,
+  "okCount": 4,
   "totalCount": 5,
   "items": {
     "marginTwse": {
@@ -127,39 +127,9 @@ window.MARKET_AUTO = {
       }
     },
     "txfTaifex": {
-      "ok": true,
+      "ok": false,
       "source": "TAIFEX futDataDown",
-      "value": {
-        "date": "20261224",
-        "contractMonth": "202701",
-        "close": 38306,
-        "change": 942,
-        "volume": 46609,
-        "openInterest": 119912,
-        "session": "一般",
-        "rowCount": 25,
-        "header": [
-          "交易日期",
-          "契約",
-          "到期月份(週別)",
-          "開盤價",
-          "最高價",
-          "最低價",
-          "收盤價",
-          "漲跌價",
-          "漲跌%",
-          "成交量",
-          "結算價",
-          "未沖銷契約數",
-          "最後最佳買價",
-          "最後最佳賣價",
-          "歷史最高價",
-          "歷史最低價",
-          "是否因訊息面暫停交易",
-          "交易時段",
-          "價差對單式委託成交量"
-        ]
-      }
+      "error": "HTTP 403"
     }
   }
 };
