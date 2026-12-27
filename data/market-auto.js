@@ -6,7 +6,7 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-26T02:46:39.152Z",
+  "fetchedAt": "2026-12-27T23:38:37.456Z",
   "tradeDate": "20261225",
   "marketOpen": true,
   "okCount": 2,
@@ -40,19 +40,33 @@ window.MARKET_AUTO = {
       "source": "TPEx OpenAPI",
       "value": {
         "date": "20261225",
-        "index": null,
-        "indexCross": null,
+        "index": {
+          "close": 290.22,
+          "source": "TWSE MIS getStockInfo（otc_o00.tw）",
+          "field": "y",
+          "misDate": "20261228",
+          "open": null,
+          "high": null,
+          "low": null,
+          "prevClose": 290.22,
+          "name": "櫃買指數"
+        },
+        "indexCross": {
+          "taiexFromMis": 38040.02,
+          "field": "y",
+          "misDate": "20261228"
+        },
         "turnoverYi": 1440.44,
         "quoteCount": 13776,
         "notes": [
-          "MIS o00 日期不符（回 20261224，要 20261225）"
+          "quotes 第 1 次 → This operation was aborted"
         ]
       }
     },
     "txfTaifex": {
       "ok": false,
       "source": "TAIFEX futDataDown",
-      "error": "HTTP 403"
+      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
     }
   }
 };
