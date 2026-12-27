@@ -6,7 +6,7 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-27T23:38:37.456Z",
+  "fetchedAt": "2026-12-27T23:41:09.263Z",
   "tradeDate": "20261225",
   "marketOpen": true,
   "okCount": 2,
@@ -57,10 +57,7 @@ window.MARKET_AUTO = {
           "misDate": "20261228"
         },
         "turnoverYi": 1440.44,
-        "quoteCount": 13776,
-        "notes": [
-          "quotes 第 1 次 → This operation was aborted"
-        ]
+        "quoteCount": 13776
       }
     },
     "txfTaifex": {
