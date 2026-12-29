@@ -7,7 +7,7 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2026-12-28T23:35:40.388Z",
+  "fetchedAt": "2026-12-29T04:48:38.821Z",
   "date": "20261229",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 16,
@@ -91,10 +91,7 @@ window.ACTIVE_ETF = {
           "shares": 1000000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00980A": {
       "ok": true,
@@ -174,10 +171,7 @@ window.ACTIVE_ETF = {
           "shares": 969000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00981A": {
       "ok": true,
@@ -257,10 +251,7 @@ window.ACTIVE_ETF = {
           "shares": 8106000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00982A": {
       "ok": true,
@@ -340,25 +331,7 @@ window.ACTIVE_ETF = {
           "shares": 270000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": [
-          {
-            "code": "3105",
-            "name": "穩懋",
-            "action": "減持",
-            "sharesChange": -3000,
-            "weightChange": -0.18
-          },
-          {
-            "code": "2316",
-            "name": "楠梓電",
-            "action": "增持",
-            "sharesChange": 1800000,
-            "weightChange": 0.78
-          }
-        ]
-      }
+      "diff": null
     },
     "00984A": {
       "ok": true,
@@ -438,10 +411,7 @@ window.ACTIVE_ETF = {
           "shares": 3095000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00985A": {
       "ok": true,
@@ -521,10 +491,7 @@ window.ACTIVE_ETF = {
           "shares": 411036
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00987A": {
       "ok": true,
@@ -604,10 +571,7 @@ window.ACTIVE_ETF = {
           "shares": 116000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00991A": {
       "ok": true,
@@ -687,10 +651,7 @@ window.ACTIVE_ETF = {
           "shares": 1450000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00992A": {
       "ok": true,
@@ -770,25 +731,7 @@ window.ACTIVE_ETF = {
           "shares": 242000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": [
-          {
-            "code": "2059",
-            "name": "川湖",
-            "action": "新增",
-            "sharesChange": 242000,
-            "weightChange": 3.98
-          },
-          {
-            "code": "3661",
-            "name": "世芯-KY",
-            "action": "剔除",
-            "sharesChange": -366000,
-            "weightChange": -4.2
-          }
-        ]
-      }
+      "diff": null
     },
     "00993A": {
       "ok": true,
@@ -868,10 +811,7 @@ window.ACTIVE_ETF = {
           "shares": 38000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00994A": {
       "ok": true,
@@ -951,25 +891,7 @@ window.ACTIVE_ETF = {
           "shares": 139000
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": [
-          {
-            "code": "3044",
-            "name": "健鼎",
-            "action": "新增",
-            "sharesChange": 139000,
-            "weightChange": 2.79
-          },
-          {
-            "code": "3661",
-            "name": "世芯-KY",
-            "action": "剔除",
-            "sharesChange": -17500,
-            "weightChange": -2.99
-          }
-        ]
-      }
+      "diff": null
     },
     "00995A": {
       "ok": true,
@@ -1049,10 +971,7 @@ window.ACTIVE_ETF = {
           "shares": 9800
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00983A": {
       "ok": true,
@@ -1132,10 +1051,7 @@ window.ACTIVE_ETF = {
           "shares": 2153
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00986A": {
       "ok": true,
@@ -1215,10 +1131,7 @@ window.ACTIVE_ETF = {
           "shares": 1200
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     },
     "00990A": {
       "ok": true,
@@ -1298,18 +1211,7 @@ window.ACTIVE_ETF = {
           "shares": 154100
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": [
-          {
-            "code": "META",
-            "name": "Meta",
-            "action": "增持",
-            "sharesChange": 2760,
-            "weightChange": 0.25
-          }
-        ]
-      }
+      "diff": null
     },
     "00997A": {
       "ok": true,
@@ -1389,71 +1291,23 @@ window.ACTIVE_ETF = {
           "shares": 19946
         }
       ],
-      "diff": {
-        "prevAsOf": "20261226",
-        "changes": []
-      }
+      "diff": null
     }
   },
   "summaryTw": {
-    "fundsWithDiff": 12,
-    "totalActiveStocks": 5,
-    "topBought": [
-      {
-        "code": "2316",
-        "name": "楠梓電",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 1800000
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 242000
-      },
-      {
-        "code": "3044",
-        "name": "健鼎",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 139000
-      }
-    ],
-    "topSold": [
-      {
-        "code": "3661",
-        "name": "世芯-KY",
-        "fundsUp": 0,
-        "fundsDown": 2,
-        "totalSharesChange": -383500
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "fundsUp": 0,
-        "fundsDown": 1,
-        "totalSharesChange": -3000
-      }
-    ],
-    "concentrationPct": 100,
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
+    "topSold": [],
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   },
   "summaryOverseas": {
-    "fundsWithDiff": 4,
-    "totalActiveStocks": 1,
-    "topBought": [
-      {
-        "code": "META",
-        "name": "Meta",
-        "fundsUp": 1,
-        "fundsDown": 0,
-        "totalSharesChange": 2760
-      }
-    ],
+    "fundsWithDiff": 0,
+    "totalActiveStocks": 0,
+    "topBought": [],
     "topSold": [],
-    "concentrationPct": 100,
+    "concentrationPct": null,
     "concentrationNote": "concentrationPct = 當天買賣異動最明顯的前5支個股，佔全部異動動作數的比例；數字越高代表主動式ETF的買賣行為越集中在少數股票"
   }
 };
