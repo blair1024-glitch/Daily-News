@@ -6,7 +6,7 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2026-12-28T21:23:20.564Z",
+  "fetchedAt": "2026-12-29T04:34:16.860Z",
   "tradeDate": "20261228",
   "marketOpen": true,
   "okCount": 5,
@@ -106,24 +106,13 @@ window.MARKET_AUTO = {
       "source": "TPEx OpenAPI",
       "value": {
         "date": "20261228",
-        "index": {
-          "close": 288.87,
-          "source": "TWSE MIS getStockInfo（otc_o00.tw）",
-          "field": "z",
-          "misDate": "20261228",
-          "open": 289.2,
-          "high": 291.97,
-          "low": 280.22,
-          "prevClose": 290.22,
-          "name": "櫃買指數"
-        },
-        "indexCross": {
-          "taiexFromMis": 37870.34,
-          "field": "z",
-          "misDate": "20261228"
-        },
+        "index": null,
+        "indexCross": null,
         "turnoverYi": 1223.64,
-        "quoteCount": 13797
+        "quoteCount": 13797,
+        "notes": [
+          "MIS → 回應不是 JSON（前 120 字：\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n）"
+        ]
       }
     },
     "txfTaifex": {
