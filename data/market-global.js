@@ -6,7 +6,7 @@
  * ok:false 代表該標的當次抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_GLOBAL = {
-  "fetchedAt": "2026-12-30T18:17:52.748Z",
+  "fetchedAt": "2026-12-30T23:34:50.336Z",
   "okCount": 16,
   "totalCount": 16,
   "items": {
@@ -15,36 +15,36 @@ window.MARKET_GLOBAL = {
       "label": "費城半導體 SOX",
       "symbol": "%5ESOX",
       "value": {
-        "close": 9634.7998,
-        "prevClose": 9825.0703,
-        "change": -190.2705,
-        "changePct": -1.94,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 9491.3506,
+        "prevClose": 9634.7998,
+        "change": -143.4492,
+        "changePct": -1.49,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 9481.1504,
+          "close": 9491.3506,
           "prevDate": "2026-12-29",
           "prevClose": 9634.7998,
-          "change": -153.6494,
-          "changePct": -1.59,
+          "change": -143.4492,
+          "changePct": -1.49,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 9634.7998,
-          "prevDate": "2026-12-28",
-          "prevClose": 9825.0703,
-          "change": -190.2705,
-          "changePct": -1.94,
+          "date": "2026-12-30",
+          "close": 9491.3506,
+          "prevDate": "2026-12-29",
+          "prevClose": 9634.7998,
+          "change": -143.4492,
+          "changePct": -1.49,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 9481.15,
+        "quotePrice": 9491.351,
         "series": [
           {
             "date": "2026-12-22",
@@ -68,7 +68,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 9481.1504
+            "close": 9491.3506
           }
         ],
         "currency": "USD",
@@ -81,36 +81,36 @@ window.MARKET_GLOBAL = {
       "label": "VIX",
       "symbol": "%5EVIX",
       "value": {
-        "close": 15.55,
-        "prevClose": 15.43,
-        "change": 0.12,
-        "changePct": 0.78,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 16.82,
+        "prevClose": 15.55,
+        "change": 1.27,
+        "changePct": 8.17,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 16.71,
+          "close": 16.82,
           "prevDate": "2026-12-29",
           "prevClose": 15.55,
-          "change": 1.16,
-          "changePct": 7.46,
+          "change": 1.27,
+          "changePct": 8.17,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 15.55,
-          "prevDate": "2026-12-28",
-          "prevClose": 15.43,
-          "change": 0.12,
-          "changePct": 0.78,
+          "date": "2026-12-30",
+          "close": 16.82,
+          "prevDate": "2026-12-29",
+          "prevClose": 15.55,
+          "change": 1.27,
+          "changePct": 8.17,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 16.71,
+        "quotePrice": 16.82,
         "series": [
           {
             "date": "2026-12-22",
@@ -134,7 +134,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 16.71
+            "close": 16.82
           }
         ],
         "currency": "USD",
@@ -147,36 +147,36 @@ window.MARKET_GLOBAL = {
       "label": "S&P 500",
       "symbol": "%5EGSPC",
       "value": {
-        "close": 7393.3999,
-        "prevClose": 7418.9702,
-        "change": -25.5703,
-        "changePct": -0.34,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 7331.4399,
+        "prevClose": 7393.3999,
+        "change": -61.96,
+        "changePct": -0.84,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 7327.0498,
+          "close": 7331.4399,
           "prevDate": "2026-12-29",
           "prevClose": 7393.3999,
-          "change": -66.3501,
-          "changePct": -0.9,
+          "change": -61.96,
+          "changePct": -0.84,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 7393.3999,
-          "prevDate": "2026-12-28",
-          "prevClose": 7418.9702,
-          "change": -25.5703,
-          "changePct": -0.34,
+          "date": "2026-12-30",
+          "close": 7331.4399,
+          "prevDate": "2026-12-29",
+          "prevClose": 7393.3999,
+          "change": -61.96,
+          "changePct": -0.84,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 7327.05,
+        "quotePrice": 7331.44,
         "series": [
           {
             "date": "2026-12-22",
@@ -200,7 +200,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 7327.0498
+            "close": 7331.4399
           }
         ],
         "currency": "USD",
@@ -213,36 +213,36 @@ window.MARKET_GLOBAL = {
       "label": "Nasdaq 綜合",
       "symbol": "%5EIXIC",
       "value": {
-        "close": 24936.3301,
-        "prevClose": 25090.6309,
-        "change": -154.3008,
-        "changePct": -0.61,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 24729.8184,
+        "prevClose": 24936.3301,
+        "change": -206.5117,
+        "changePct": -0.83,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 24671.7754,
+          "close": 24729.8184,
           "prevDate": "2026-12-29",
           "prevClose": 24936.3301,
-          "change": -264.5547,
-          "changePct": -1.06,
+          "change": -206.5117,
+          "changePct": -0.83,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 24936.3301,
-          "prevDate": "2026-12-28",
-          "prevClose": 25090.6309,
-          "change": -154.3008,
-          "changePct": -0.61,
+          "date": "2026-12-30",
+          "close": 24729.8184,
+          "prevDate": "2026-12-29",
+          "prevClose": 24936.3301,
+          "change": -206.5117,
+          "changePct": -0.83,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 24671.775,
+        "quotePrice": 24729.818,
         "series": [
           {
             "date": "2026-12-22",
@@ -266,7 +266,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 24671.7754
+            "close": 24729.8184
           }
         ],
         "currency": "USD",
@@ -279,36 +279,36 @@ window.MARKET_GLOBAL = {
       "label": "Dow Jones",
       "symbol": "%5EDJI",
       "value": {
-        "close": 50455.9414,
-        "prevClose": 50481.9219,
-        "change": -25.9805,
-        "changePct": -0.05,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 49962.5117,
+        "prevClose": 50455.9414,
+        "change": -493.4297,
+        "changePct": -0.98,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 50015.5781,
+          "close": 49962.5117,
           "prevDate": "2026-12-29",
           "prevClose": 50455.9414,
-          "change": -440.3633,
-          "changePct": -0.87,
+          "change": -493.4297,
+          "changePct": -0.98,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 50455.9414,
-          "prevDate": "2026-12-28",
-          "prevClose": 50481.9219,
-          "change": -25.9805,
-          "changePct": -0.05,
+          "date": "2026-12-30",
+          "close": 49962.5117,
+          "prevDate": "2026-12-29",
+          "prevClose": 50455.9414,
+          "change": -493.4297,
+          "changePct": -0.98,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 50015.58,
+        "quotePrice": 49962.51,
         "series": [
           {
             "date": "2026-12-22",
@@ -332,7 +332,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 50015.5781
+            "close": 49962.5117
           }
         ],
         "currency": "USD",
@@ -345,36 +345,36 @@ window.MARKET_GLOBAL = {
       "label": "US 10Y 殖利率",
       "symbol": "%5ETNX",
       "value": {
-        "close": 5.064,
-        "prevClose": 5.036,
-        "change": 0.028,
-        "changePct": 0.56,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 5.056,
+        "prevClose": 5.064,
+        "change": -0.008,
+        "changePct": -0.16,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 5.062,
+          "close": 5.056,
           "prevDate": "2026-12-29",
           "prevClose": 5.064,
-          "change": -0.002,
-          "changePct": -0.04,
+          "change": -0.008,
+          "changePct": -0.16,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 5.064,
-          "prevDate": "2026-12-28",
-          "prevClose": 5.036,
-          "change": 0.028,
-          "changePct": 0.56,
+          "date": "2026-12-30",
+          "close": 5.056,
+          "prevDate": "2026-12-29",
+          "prevClose": 5.064,
+          "change": -0.008,
+          "changePct": -0.16,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 5.062,
+        "quotePrice": 5.056,
         "series": [
           {
             "date": "2026-12-22",
@@ -398,7 +398,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 5.062
+            "close": 5.056
           }
         ],
         "currency": "USD",
@@ -411,36 +411,36 @@ window.MARKET_GLOBAL = {
       "label": "US 30Y 殖利率",
       "symbol": "%5ETYX",
       "value": {
-        "close": 5.46,
-        "prevClose": 5.438,
-        "change": 0.022,
-        "changePct": 0.4,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 5.471,
+        "prevClose": 5.46,
+        "change": 0.011,
+        "changePct": 0.2,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 5.475,
+          "close": 5.471,
           "prevDate": "2026-12-29",
           "prevClose": 5.46,
-          "change": 0.015,
-          "changePct": 0.27,
+          "change": 0.011,
+          "changePct": 0.2,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 5.46,
-          "prevDate": "2026-12-28",
-          "prevClose": 5.438,
-          "change": 0.022,
-          "changePct": 0.4,
+          "date": "2026-12-30",
+          "close": 5.471,
+          "prevDate": "2026-12-29",
+          "prevClose": 5.46,
+          "change": 0.011,
+          "changePct": 0.2,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 5.475,
+        "quotePrice": 5.471,
         "series": [
           {
             "date": "2026-12-22",
@@ -464,7 +464,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 5.475
+            "close": 5.471
           }
         ],
         "currency": "USD",
@@ -477,36 +477,36 @@ window.MARKET_GLOBAL = {
       "label": "US 5Y 殖利率",
       "symbol": "%5EFVX",
       "value": {
-        "close": 4.896,
-        "prevClose": 4.87,
-        "change": 0.026,
-        "changePct": 0.53,
-        "asOf": "2026-12-29",
-        "prevAsOf": "2026-12-28",
+        "close": 4.87,
+        "prevClose": 4.896,
+        "change": -0.026,
+        "changePct": -0.53,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
-        "live": true,
+        "live": false,
         "latest": {
           "date": "2026-12-30",
-          "close": 4.877,
+          "close": 4.87,
           "prevDate": "2026-12-29",
           "prevClose": 4.896,
-          "change": -0.019,
-          "changePct": -0.39,
+          "change": -0.026,
+          "changePct": -0.53,
           "gapDays": 1,
           "gapSuspect": false
         },
         "settled": {
-          "date": "2026-12-29",
-          "close": 4.896,
-          "prevDate": "2026-12-28",
-          "prevClose": 4.87,
-          "change": 0.026,
-          "changePct": 0.53,
+          "date": "2026-12-30",
+          "close": 4.87,
+          "prevDate": "2026-12-29",
+          "prevClose": 4.896,
+          "change": -0.026,
+          "changePct": -0.53,
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 4.877,
+        "quotePrice": 4.87,
         "series": [
           {
             "date": "2026-12-22",
@@ -530,7 +530,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 4.877
+            "close": 4.87
           }
         ],
         "currency": "USD",
@@ -554,11 +554,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 106.94,
+          "close": 106.981,
           "prevDate": "2026-12-29",
           "prevClose": 106.81,
-          "change": 0.13,
-          "changePct": 0.12,
+          "change": 0.171,
+          "changePct": 0.16,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -572,7 +572,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 106.94,
+        "quotePrice": 106.981,
         "series": [
           {
             "date": "2026-12-22",
@@ -596,7 +596,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 106.94
+            "close": 106.981
           }
         ],
         "currency": "USD",
@@ -620,11 +620,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 76.98,
+          "close": 77.42,
           "prevDate": "2026-12-29",
           "prevClose": 78.93,
-          "change": -1.95,
-          "changePct": -2.47,
+          "change": -1.51,
+          "changePct": -1.91,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -638,7 +638,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 76.98,
+        "quotePrice": 77.42,
         "series": [
           {
             "date": "2026-12-22",
@@ -662,7 +662,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 76.98
+            "close": 77.42
           }
         ],
         "currency": "USD",
@@ -686,11 +686,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 84.98,
+          "close": 85.46,
           "prevDate": "2026-12-29",
           "prevClose": 89.37,
-          "change": -4.39,
-          "changePct": -4.91,
+          "change": -3.91,
+          "changePct": -4.38,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -704,7 +704,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 84.98,
+        "quotePrice": 85.46,
         "series": [
           {
             "date": "2026-12-22",
@@ -728,7 +728,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 84.98
+            "close": 85.46
           }
         ],
         "currency": "USD",
@@ -752,11 +752,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 3528.6001,
+          "close": 3534.5,
           "prevDate": "2026-12-29",
           "prevClose": 3564.2,
-          "change": -35.5999,
-          "changePct": -1,
+          "change": -29.7,
+          "changePct": -0.83,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -770,7 +770,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 3528.6,
+        "quotePrice": 3534.5,
         "series": [
           {
             "date": "2026-12-22",
@@ -794,7 +794,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 3528.6001
+            "close": 3534.5
           }
         ],
         "currency": "USD",
@@ -818,11 +818,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 162.373,
+          "close": 162.393,
           "prevDate": "2026-12-29",
           "prevClose": 162.583,
-          "change": -0.21,
-          "changePct": -0.13,
+          "change": -0.19,
+          "changePct": -0.12,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -836,7 +836,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 162.373,
+        "quotePrice": 162.393,
         "series": [
           {
             "date": "2026-12-22",
@@ -860,7 +860,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 162.373
+            "close": 162.393
           }
         ],
         "currency": "JPY",
@@ -884,11 +884,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 6.6523,
+          "close": 6.6532,
           "prevDate": "2026-12-29",
           "prevClose": 6.7052,
-          "change": -0.0529,
-          "changePct": -0.79,
+          "change": -0.052,
+          "changePct": -0.78,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -902,7 +902,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 6.6523,
+        "quotePrice": 6.6532,
         "series": [
           {
             "date": "2026-12-22",
@@ -926,7 +926,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 6.6523
+            "close": 6.6532
           }
         ],
         "currency": "CNY",
@@ -950,11 +950,11 @@ window.MARKET_GLOBAL = {
         "live": true,
         "latest": {
           "date": "2026-12-30",
-          "close": 33.05,
+          "close": 33.065,
           "prevDate": "2026-12-29",
           "prevClose": 33.0607,
-          "change": -0.0107,
-          "changePct": -0.03,
+          "change": 0.0043,
+          "changePct": 0.01,
           "gapDays": 1,
           "gapSuspect": false
         },
@@ -968,7 +968,7 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
-        "quotePrice": 33.05,
+        "quotePrice": 33.065,
         "series": [
           {
             "date": "2026-12-22",
@@ -992,7 +992,7 @@ window.MARKET_GLOBAL = {
           },
           {
             "date": "2026-12-30",
-            "close": 33.05
+            "close": 33.065
           }
         ],
         "currency": "TWD",
