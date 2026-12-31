@@ -6,7 +6,7 @@
  * ok:false 代表該標的當次抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_GLOBAL = {
-  "fetchedAt": "2026-12-31T23:35:41.078Z",
+  "fetchedAt": "2026-12-31T23:37:37.910Z",
   "okCount": 16,
   "totalCount": 16,
   "items": {
