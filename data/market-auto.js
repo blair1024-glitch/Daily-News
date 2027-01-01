@@ -6,124 +6,39 @@
  * ok:false 代表該欄位當天抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_AUTO = {
-  "fetchedAt": "2027-01-01T03:32:05.401Z",
-  "tradeDate": "20261231",
+  "fetchedAt": "2027-01-01T18:44:48.378Z",
+  "tradeDate": "20270101",
   "marketOpen": true,
-  "okCount": 4,
+  "okCount": 1,
   "totalCount": 5,
   "items": {
     "marginTwse": {
-      "ok": true,
+      "ok": false,
       "source": "TWSE MI_MARGN",
-      "value": {
-        "date": "20261231",
-        "financingAmountYi": {
-          "prevBalance": 4202.69,
-          "balance": 4218.81,
-          "change": 16.12,
-          "raw": [
-            "融資金額(仟元)",
-            "12,460,370",
-            "10,504,080",
-            "344,170",
-            "420,268,850",
-            "421,880,970"
-          ]
-        },
-        "shortSellingAmountYi": null,
-        "financingUnits": {
-          "prevBalance": 8533190,
-          "balance": 8546814,
-          "change": 13624,
-          "raw": [
-            "融資(交易單位)",
-            "213,425",
-            "187,884",
-            "11,917",
-            "8,533,190",
-            "8,546,814"
-          ]
-        },
-        "shortSellingUnits": {
-          "prevBalance": 211361,
-          "balance": 211291,
-          "change": -70,
-          "raw": [
-            "融券(交易單位)",
-            "8,671",
-            "11,961",
-            "3,360",
-            "211,361",
-            "211,291"
-          ]
-        },
-        "summaryLabels": [
-          "融資(交易單位)",
-          "融券(交易單位)",
-          "融資金額(仟元)"
-        ]
-      }
+      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
     },
     "instTwse": {
-      "ok": true,
+      "ok": false,
       "source": "TWSE BFI82U",
-      "value": {
-        "date": "20261231",
-        "unit": "億元",
-        "foreign": -214.71,
-        "investmentTrust": -3.95,
-        "dealer": 19.3,
-        "dealerSelf": 12.22,
-        "dealerHedge": 7.08,
-        "total": -199.35,
-        "checksum": -199.36,
-        "checksumDelta": -0.01,
-        "unitNames": [
-          "自營商(自行買賣)",
-          "自營商(避險)",
-          "投信",
-          "外資及陸資(不含外資自營商)",
-          "外資自營商",
-          "合計"
-        ]
-      }
+      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
     },
     "dailyMarket": {
-      "ok": true,
+      "ok": false,
       "source": "TWSE FMTQIK",
-      "value": {
-        "date": "20261231",
-        "requestedDate": "20261231",
-        "matchedRequest": true,
-        "rocDate": "115/12/31",
-        "turnoverYi": 5500.6,
-        "taiexClose": 38835.27,
-        "taiexChange": -240.64
-      }
+      "error": "當日資料尚未發布（抓取時間早於該來源發布時間）"
     },
     "otcTpex": {
       "ok": true,
       "source": "TPEx OpenAPI",
       "value": {
-        "date": "20261231",
-        "index": {
-          "close": 302.22,
-          "source": "TWSE MIS getStockInfo（otc_o00.tw）",
-          "field": "z",
-          "misDate": "20261231",
-          "open": 299.12,
-          "high": 304.45,
-          "low": 297.03,
-          "prevClose": 299.96,
-          "name": "櫃買指數"
-        },
-        "indexCross": {
-          "taiexFromMis": 38835.27,
-          "field": "z",
-          "misDate": "20261231"
-        },
+        "date": "20270101",
+        "index": null,
+        "indexCross": null,
         "turnoverYi": 1636.38,
-        "quoteCount": 13731
+        "quoteCount": 13731,
+        "notes": [
+          "MIS o00 日期不符（回 20261231，要 20270101）"
+        ]
       }
     },
     "txfTaifex": {
