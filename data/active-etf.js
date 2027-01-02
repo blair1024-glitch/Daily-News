@@ -7,8 +7,8 @@
  * ok:false 代表該代號當次抓不到（可能代號不存在、已下市或頁面改版）。
  */
 window.ACTIVE_ETF = {
-  "fetchedAt": "2027-01-01T03:55:54.210Z",
-  "date": "20270101",
+  "fetchedAt": "2027-01-02T03:37:19.402Z",
+  "date": "20270102",
   "source": "MoneyDJ理財網 ETF持股狀況頁（第三方資料，非投信/證交所官方原始揭露，逐檔以 fund.source 列出網址）",
   "okCount": 0,
   "totalCount": 16,
