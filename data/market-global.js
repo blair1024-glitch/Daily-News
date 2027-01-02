@@ -6,7 +6,7 @@
  * ok:false 代表該標的當次抓不到，error 說明原因——請據實標註，不要沿用舊值。
  */
 window.MARKET_GLOBAL = {
-  "fetchedAt": "2027-01-01T18:44:49.584Z",
+  "fetchedAt": "2027-01-02T03:05:59.542Z",
   "okCount": 16,
   "totalCount": 16,
   "items": {
@@ -807,26 +807,16 @@ window.MARKET_GLOBAL = {
       "label": "USD/JPY",
       "symbol": "JPY%3DX",
       "value": {
-        "close": 162.427,
-        "prevClose": 162.736,
-        "change": -0.309,
-        "changePct": -0.19,
-        "asOf": "2026-12-31",
-        "prevAsOf": "2026-12-30",
+        "close": 162.736,
+        "prevClose": 162.583,
+        "change": 0.153,
+        "changePct": 0.09,
+        "asOf": "2026-12-30",
+        "prevAsOf": "2026-12-29",
         "gapDays": 1,
         "gapSuspect": false,
         "live": true,
         "latest": {
-          "date": "2027-01-01",
-          "close": 162.55,
-          "prevDate": "2026-12-31",
-          "prevClose": 162.427,
-          "change": 0.123,
-          "changePct": 0.08,
-          "gapDays": 1,
-          "gapSuspect": false
-        },
-        "settled": {
           "date": "2026-12-31",
           "close": 162.427,
           "prevDate": "2026-12-30",
@@ -836,8 +826,22 @@ window.MARKET_GLOBAL = {
           "gapDays": 1,
           "gapSuspect": false
         },
+        "settled": {
+          "date": "2026-12-30",
+          "close": 162.736,
+          "prevDate": "2026-12-29",
+          "prevClose": 162.583,
+          "change": 0.153,
+          "changePct": 0.09,
+          "gapDays": 1,
+          "gapSuspect": false
+        },
         "quotePrice": 162.55,
         "series": [
+          {
+            "date": "2026-12-23",
+            "close": 161.609
+          },
           {
             "date": "2026-12-24",
             "close": 161.809
@@ -857,10 +861,6 @@ window.MARKET_GLOBAL = {
           {
             "date": "2026-12-31",
             "close": 162.427
-          },
-          {
-            "date": "2027-01-01",
-            "close": 162.55
           }
         ],
         "currency": "JPY",
@@ -883,13 +883,13 @@ window.MARKET_GLOBAL = {
         "gapSuspect": false,
         "live": true,
         "latest": {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "close": 6.6543,
           "prevDate": "2026-12-31",
           "prevClose": 6.7052,
           "change": -0.0509,
           "changePct": -0.76,
-          "gapDays": 1,
+          "gapDays": 2,
           "gapSuspect": false
         },
         "settled": {
@@ -925,7 +925,7 @@ window.MARKET_GLOBAL = {
             "close": 6.7052
           },
           {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "close": 6.6543
           }
         ],
